@@ -26,7 +26,7 @@ Steps Summary
 1. Prepare parts
 2. Solder diodes
 3. Install Pro Micro board
-4. Basic testing
+4. Basic test
 5. Solder key switches and TRRS connectors
 6. Complete!
 
@@ -51,8 +51,8 @@ If you want the Pro Micro removable, then solder the pin sockets on the PCB, so 
 
 Solder RESET button (choose one of the two sides to solder). In general, the Pro Micro already has RESET pull-up resistor, so you do not need to solder `R1`.
 
-### 4. Basic testing
+### 4. Basic Test
 
-### 5. Solder key switches and TRRS connectors
+### 5. Solder Key Switches and TRRS Connectors
 
 ### 6. Complete!
