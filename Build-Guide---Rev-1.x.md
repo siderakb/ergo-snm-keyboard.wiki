@@ -10,7 +10,7 @@ Here's a table of parts needed fot the build:
 |Items|Qty|Description|
 |-|-|-|
 |ErgoSNM `Rev 1.x` PCB|2||
-|[Pro Micro](https://www.sparkfun.com/products/12587) board|2|Or [Elite-C](https://deskthority.net/wiki/Elite-C), [Next μ](https://github.com/ziteh/next-micro), [RP Micro](https://github.com/ziteh/rp-micro) and other compatible boards. 3.3V version is recommended.|
+|[Pro Micro](https://www.sparkfun.com/products/12587) board|2|Or compatible boards e.g.  [Elite-C](https://deskthority.net/wiki/Elite-C), [Next μ](https://github.com/ziteh/next-micro) and [RP Micro](https://github.com/ziteh/rp-micro). 3.3V version is recommended.|
 |1N4148 diode (SOD-123 package)|70|Ghosting elimination diodes. The model number with the `W` suffix usually means SOD-123 package, i.e. 1N4148W.|
 |MX style switch|70|Mechanical keyboard switches.|
 |PJ-393 8P 3.5mm TRRS connector|2|Used to plug in the TRRS cable to connect the two sides.|
