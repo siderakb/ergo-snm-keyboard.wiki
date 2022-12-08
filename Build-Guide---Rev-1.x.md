@@ -10,7 +10,7 @@ Here's a table of parts needed fot the build:
 |Items|Qty|Description|
 |-|-|-|
 |ErgoSNM `Rev 1.x` PCB|2||
-|[Pro Micro](https://www.sparkfun.com/products/12587) board|2|Or compatible boards e.g.  [Elite-C](https://deskthority.net/wiki/Elite-C), [Next μ](https://github.com/ziteh/next-micro) and [RP Micro](https://github.com/ziteh/rp-micro). 3.3V version is recommended.|
+|[Pro Micro](https://www.sparkfun.com/products/12587) board|2|Or compatible boards, e.g.  [Elite-C](https://deskthority.net/wiki/Elite-C), [Next μ](https://github.com/ziteh/next-micro) and [RP Micro](https://github.com/ziteh/rp-micro). 3.3V version is recommended.|
 |1N4148 diode (SOD-123 package)|70|Ghosting elimination diodes. The model number with the `W` suffix usually means SOD-123 package, i.e. 1N4148W.|
 |MX style switch|70|Mechanical keyboard switches.|
 |PJ-393 8P 3.5mm TRRS connector|2|Used to plug in the TRRS cable to connect the two sides.|
@@ -47,9 +47,9 @@ The cathode side is marked by lines on the diodes, and the other side is the ano
 ### 3. Install Pro Micro Board
 In order to check if there are defects in the parts as soon as possible, install the Pro Micro onto the keyboard and testing the keys is the straightforward way.
 
-If you want the Pro Micro removable, then solder the pin sockets on the PCB, so that the Pro Micro can be pluggeg in. If you don't need it to be removable, you can also just solder it to the PCB with pin headers.
-
 Solder RESET button (choose one of the two sides to solder). In general, the Pro Micro already has RESET pull-up resistor, so you do not need to solder `R1`.
+
+If you want the Pro Micro removable, then solder the pin sockets on the PCB, so that the Pro Micro can be pluggeg in. If you don't need it to be removable, you can also just solder it to the PCB with pin headers.
 
 ### 4. Basic Test
 
