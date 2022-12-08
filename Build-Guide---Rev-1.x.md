@@ -21,7 +21,7 @@ Here's a table of parts needed fot the build:
 |JST PH2.0 2P connector|2|*Optional*. Battery connector.|
 |Kailh/Gateron MX style hot-swap socket|70|*Optional*.|
 
-## Build Steps
+# Build Steps
 Steps Summary
 1. Prepare parts
 2. Solder diodes
@@ -32,27 +32,27 @@ Steps Summary
 
 `Rev 1.x` PCB is designed as left and right in one, it can be used as either the left- or right-hand side. Some components have footprints on both sides, you can choose any single side for soldering.
 
-### 1. Prepare Parts
+## 1. Prepare Parts
 You must prepare all the parts and tools needed.
 
 PCB can order from JLCPCB or PCBWay.
 
-### 2. Solder Diodes
+## 2. Solder Diodes
 First, solder all the diodes.
 
 Diodes are unidirectional, solder them in the wrong direction will make the keyboard not work, please note which side is anode (+) and which side is cathode (-).
 
 The cathode side is marked by lines on the diodes, and the other side is the anode. On the PCB, there is also a line marked on the cathode side. Please solder each diode respectively according to its polarity mark on the PCB.
 
-### 3. Install Pro Micro Board
+## 3. Install Pro Micro Board
 In order to check if there are defects in the parts as soon as possible, install the Pro Micro onto the keyboard and testing the keys is the straightforward way.
 
 Solder RESET button (choose one of the two sides to solder). In general, the Pro Micro already has RESET pull-up resistor, so you do not need to solder `R1`.
 
 If you want the Pro Micro removable, then solder the pin sockets on the PCB, so that the Pro Micro can be pluggeg in. If you don't need it to be removable, you can also just solder it to the PCB with pin headers.
 
-### 4. Basic Test
+## 4. Basic Test
 
-### 5. Solder Key Switches and TRRS Connectors
+## 5. Solder Key Switches and TRRS Connectors
 
-### 6. Complete!
+## 6. Complete!
