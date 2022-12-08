@@ -2,7 +2,7 @@
 
 This build guide is for the ErgoSNM `Rev 1.x`.
 
-## Parts List
+# Parts List
 
 I didn't prepare the PCBA files for `Rev 1.x`, so you need to order the PCB and all the components, and solder them yourself.
 
