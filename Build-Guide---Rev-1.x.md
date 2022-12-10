@@ -27,7 +27,7 @@ Steps Summary
 2. Solder components
 3. Mount Pro Micro board
 4. Basic test
-6. Complete!
+5. Complete!
 
 `Rev 1.x` PCB is designed as left and right in one, it can be used as either the left- or right-hand side. Some components have footprints on both sides, you can choose any single side for soldering.
 
@@ -69,10 +69,8 @@ The pin sockets of `Rev 1.0` is 1*13 pins, one more pin than Pro Micro, this is 
 
 If your board is the same as the Pro Micro, only 12 pins on one side, or the topmost (near USB) pins is not the battery pins, align your board with the bottom edge of the socket and install. Also make sure that the 3 pins marked with GND on the PCB match the GND of the board.
 
-For the right hand side, your board need to be mount upside down.
+For the right hand side, your board need to be solder and mount upside down.
 
 ## 4. Basic Test
 
-## 5. Solder Key Switches and TRRS Connectors
-
-## 6. Complete!
+## 5. Complete!
