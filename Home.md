@@ -1,1 +1,1 @@
-Welcome to the ErgoSNM Keyboard wiki!
+Welcome to the ErgoSNM Keyboard WiKi!
