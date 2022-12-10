@@ -29,7 +29,7 @@ Steps Summary
 4. Flash & test
 5. Complete!
 
-`Rev 1.x` PCB is designed as left and right in one, it can be used as either the left- or right-hand half. Some components have footprints on both sides of the PCB, you can choose any single side for soldering.
+`Rev 1.x` PCB is reversible, meaning it can be used as either the left- or right-hand half. Some components have footprints on both sides of the PCB, you can choose any single side for soldering.
 
 ## 1. Prepare Parts
 You must prepare all the parts and tools needed.
