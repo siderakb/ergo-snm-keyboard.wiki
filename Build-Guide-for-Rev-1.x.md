@@ -52,16 +52,13 @@ First, solder all the diodes. Diodes are unidirectional, solder them in the inco
 
 The cathode side is marked by lines on the diodes, and the other side is the anode. On the PCB, there is also a line marked on the cathode side. Please solder each diode respectively according to its polarity mark on the PCB.
 
-<a href="https://i.imgur.com/CU7DXw2.jpg"><img src="https://i.imgur.com/CU7DXw2.jpg" width="480"></a>
-
+<a href="https://i.imgur.com/CU7DXw2.jpg"><img src="https://i.imgur.com/CU7DXw2.jpg" width="480"></a>  
 ▲ Diode polarity marking.
 
 <a href="https://i.imgur.com/tfoMWkK.jpg"><img src="https://i.imgur.com/tfoMWkK.jpg" width="480"></a>  
-
 ▲ Diodes soldered with the correct polarity.
 
 <a href="https://i.imgur.com/BfJDvfF.jpg"><img src="https://i.imgur.com/BfJDvfF.jpg" width="480"></a>  
-
 ▲ Note the markings of different diodes.
 
 Next, solder RESET button (choose one side of the PCB for soldering). In general, the Pro Micro already has RESET pull-up resistor, so you do not need to solder `R1`, if you want to solder `R1`, 1k\~10kΩ should be fine.
@@ -71,11 +68,9 @@ If you want to use I²C as the split keyboard transport communication, than you 
 Note the direction of placement when solder hot-swap sockets, the incorrect placement will block the hole.
 
 <a href="https://i.imgur.com/y9A23bO.jpg"><img src="https://i.imgur.com/y9A23bO.jpg" width="480"></a>  
-
 ▲ Hot-swap sockets placement.
 
 <a href="https://i.imgur.com/jvgJSLK.jpg"><img src="https://i.imgur.com/jvgJSLK.jpg" width="480"></a>  
-
 ▲ Soldered diodes and hot-swap sockets.
 
 If you want the Pro Micro removable, then solder the pin sockets on the PCB, so that the Pro Micro can be pluggeg in. If you don't need it to be removable, you can also just solder it to the PCB with pin headers.
@@ -90,13 +85,11 @@ The pin sockets of `Rev 1.0` is 1*13 pins, one more pin than Pro Micro, this is 
 If your board is the same as the Pro Micro, only 12 pins on one side, or the topmost (near USB) pins is not the battery pins, align your board with the bottom edge of the socket and insert. Also make sure that the 3 pins marked with GND on the PCB match the GND of the board.
 
 <a href="https://i.imgur.com/BcZsAtd.jpg"><img src="https://i.imgur.com/BcZsAtd.jpg" width="480"></a>  
-
 ▲ Plug in Pro Micro board.
 
 For the right-hand half, your board need to be solder and insert upside down.
 
 <a href="https://i.imgur.com/AHmFrbP.jpg"><img src="https://i.imgur.com/AHmFrbP.jpg" width="900"></a>  
-
 ▲ Right Pro Micro upside down installation.
 
 ## 4. Flash & Test
