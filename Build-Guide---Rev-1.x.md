@@ -14,7 +14,7 @@ Here's a table of parts needed fot the build:
 | MX style switch                                            | 70  | Mechanical keyboard switches.                                                                                                                                                                              |
 | PJ-393 8P 3.5mm TRRS connector                             | 2   | Used to plug in the TRRS cable to connect the two sides.                                                                                                                                                   |
 | TL3342 4P push button                                      | 2   | Aka 5.2*5.2mm tactile switch. Used as the RESET button.                                                                                                                                                    |
-| 2.54mm 1*13P Pin socket                                    | 2   | Pro Micro board socket. *Optional*.                                                                                                                                                                        |
+| 2.54mm 1*13P Pin socket                                    | 2   | Pro Micro board sockets. *Optional*.                                                                                                                                                                       |
 | 1k\~10kΩ resistor (0603 package, 1608 metric)              | 2   | RESET pull-up resistors. *Optional*.                                                                                                                                                                       |
 | 4.7kΩ resistor (0603 package, 1608 metric)                 | 2   | I²C pull-up resistors. *Optional*.                                                                                                                                                                         |
 | MSK-23D20-T 2P3T switch                                    | 2   | Battery switch. *Optional*.                                                                                                                                                                                |
@@ -25,8 +25,8 @@ Here's a table of parts needed fot the build:
 Steps Summary
 1. Prepare parts
 2. Solder components
-3. Mount Pro Micro board
-4. Basic test
+3. Plug in Pro Micro board
+4. Flash & test
 5. Complete!
 
 `Rev 1.x` PCB is designed as left and right in one, it can be used as either the left- or right-hand half. Some components have footprints on both sides of the PCB, you can choose any single side for soldering.
@@ -62,15 +62,38 @@ If you want the Pro Micro removable, then solder the pin sockets on the PCB, so 
 
 > Note that the TRRS pin order in `Rev 1.0` is wrong, solder it on the PCB will short VCC and GND.
 
-## 3. Mount Pro Micro Board
-Mount Pro Mico onto PCB.
+## 3. Plug in Pro Micro Board
+Plug the Pro Mico into the PCB.
 
 The pin sockets of `Rev 1.0` is 1*13 pins, one more pin than Pro Micro, this is reserved for the battery pins of the board with charging circuit such as [nRFMicro](https://github.com/joric/nrfmicro) or [MDBTMicro](https://github.com/ziteh/mdbt-micro).
 
-If your board is the same as the Pro Micro, only 12 pins on one side, or the topmost (near USB) pins is not the battery pins, align your board with the bottom edge of the socket and install. Also make sure that the 3 pins marked with GND on the PCB match the GND of the board.
+If your board is the same as the Pro Micro, only 12 pins on one side, or the topmost (near USB) pins is not the battery pins, align your board with the bottom edge of the socket and insert. Also make sure that the 3 pins marked with GND on the PCB match the GND of the board.
 
-For the right-hand half, your board need to be solder and mount upside down.
+For the right-hand half, your board need to be solder and insert upside down.
 
-## 4. Basic Test
+## 4. Flash & Test
+Now that the circuit board part is completed, the next step is flashing firmware.
+
+For `Rev 1.x`, I only prepare the [QMK](https://qmk.fm/) firmware, the repo is [here](https://github.com/ziteh/ergo-snm-keyboard-qmk).
+
+The specific steps may differ depending on the board you are using, the following is an example of Pro Micro:
+1. Prepare `.hex` firmware files, left and right hands have their own files.
+2. Install, open and setup firmware flashing tool, e.g. [QMK Toolbox](https://github.com/qmk/qmk_toolbox) or [AVRDUDESS](https://blog.zakkemble.net/avrdudess-a-gui-for-avrdude/). My personal preference AVRDUDESS.
+3. Connect the one half of the keyboard to computer with USB.
+4. Press RESET button twice quickly, Pro Micro will enter bootloader mode for 8 seconds.
+5. Flash.
+6. Repeat the above steps for other half.
+
+![AVRDUDESS setup example](https://1.bp.blogspot.com/-h_kR_cbyiI0/Xu8SLCaQHQI/AAAAAAAAChU/KdGDqoghBnArI9ZTjw6yywYsBMCE1ZDmgCK4BGAsYHg/s646/AVRDUDESS-01.jpg)  
+▲ AVRDUDESS setup example, "Port" select according to the actual situation.
+
+Bootloader mode only 8 secs, which makes flashing not so easy. You can open device manager (Windows), enter bootloader mode and confirm the COM port of Pro Micro, setup this COM port for AVRDUDESS (even if this port does not exist now), enter bootloader mode again and click "Program!" to flash.
+
+[Pro Micro flashing video](https://www.youtube.com/watch?v=_KihNT558II)
+
+After flashing, you can use a site like [this](https://en.key-test.ru/) or [this](https://keytest.vn/) to test the keyboard.
+
+> For more info about bootloader/DFU of Pro Micro， please refer to [this](https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide/troubleshooting-and-faq#ts-reset).
 
 ## 5. Complete!
+The keyboard is ready and you can use it now!
