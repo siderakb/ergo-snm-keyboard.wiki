@@ -85,7 +85,7 @@ The specific steps may differ depending on the board you are using, the followin
 6. Repeat the above steps for other half.
 
 ![AVRDUDESS setup example](https://1.bp.blogspot.com/-h_kR_cbyiI0/Xu8SLCaQHQI/AAAAAAAAChU/KdGDqoghBnArI9ZTjw6yywYsBMCE1ZDmgCK4BGAsYHg/s646/AVRDUDESS-01.jpg)  
-▲ AVRDUDESS setup example, "Port" select according to the actual situation.
+▲ AVRDUDESS setup example, "Port" and "Flash" path select according to the actual situation.
 
 Bootloader mode only 8 secs, which makes flashing not so easy. You can open device manager (Windows), enter bootloader mode and confirm the COM port of Pro Micro, setup this COM port for AVRDUDESS (even if this port does not exist now), enter bootloader mode again and click "Program!" to flash.
 
