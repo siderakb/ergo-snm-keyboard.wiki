@@ -110,8 +110,6 @@ The specific steps may differ depending on the board you are using, the followin
 
 Bootloader mode only 8 secs, which makes flashing not so easy. You can open device manager (Windows), enter bootloader mode and confirm the COM port of Pro Micro, setup this COM port for AVRDUDESS (even if this port does not exist now), enter bootloader mode again and click "Program!" to flash.
 
-[Pro Micro flashing video](https://www.youtube.com/watch?v=_KihNT558II)
-
 After flashing, you can use a site like [this](https://en.key-test.ru/) or [this](https://keytest.vn/) to test the keyboard.
 
 > For more info about bootloader/DFU of Pro Micro, please refer to [this](https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide/troubleshooting-and-faq#ts-reset).
