@@ -29,7 +29,7 @@ Steps Summary
 4. Basic test
 5. Complete!
 
-`Rev 1.x` PCB is designed as left and right in one, it can be used as either the left- or right-hand side. Some components have footprints on both sides, you can choose any single side for soldering.
+`Rev 1.x` PCB is designed as left and right in one, it can be used as either the left- or right-hand half. Some components have footprints on both sides of the PCB, you can choose any single side for soldering.
 
 ## 1. Prepare Parts
 You must prepare all the parts and tools needed.
@@ -52,7 +52,7 @@ First, solder all the diodes. Diodes are unidirectional, solder them in the inco
 
 The cathode side is marked by lines on the diodes, and the other side is the anode. On the PCB, there is also a line marked on the cathode side. Please solder each diode respectively according to its polarity mark on the PCB.
 
-Next, solder RESET button (choose one of the two sides to solder). In general, the Pro Micro already has RESET pull-up resistor, so you do not need to solder `R1`, if you want to solder `R1`, 1k\~10kΩ should be fine.
+Next, solder RESET button (choose one side of the PCB for soldering). In general, the Pro Micro already has RESET pull-up resistor, so you do not need to solder `R1`, if you want to solder `R1`, 1k\~10kΩ should be fine.
 
 If you want to use I²C as the split keyboard transport communication, than you need to solder `R2` and `R3` resistors on either side. If you don't known what that means, don't solder them. Default is not used I²C. For more info about this, please refer to [QMK - Split Keyboard](https://docs.qmk.fm/#/feature_split_keyboard).
 
@@ -69,7 +69,7 @@ The pin sockets of `Rev 1.0` is 1*13 pins, one more pin than Pro Micro, this is 
 
 If your board is the same as the Pro Micro, only 12 pins on one side, or the topmost (near USB) pins is not the battery pins, align your board with the bottom edge of the socket and install. Also make sure that the 3 pins marked with GND on the PCB match the GND of the board.
 
-For the right hand side, your board need to be solder and mount upside down.
+For the right-hand half, your board need to be solder and mount upside down.
 
 ## 4. Basic Test
 
