@@ -75,7 +75,7 @@ Note the direction of placement when solder hot-swap sockets, the incorrect plac
 
 If you want the Pro Micro removable, then solder the pin sockets on the PCB, so that the Pro Micro can be pluggeg in. If you don't need it to be removable, you can also just solder it to the PCB with pin headers.
 
-> Note that the TRRS pin order in `Rev 1.0` is wrong, solder it on the PCB will short VCC and GND.
+> Note that the TRRS pin order in `Rev 1.0` is wrong, solder it on the PCB will short VCC and GND. This issue fixed in `Rev 1.1`.
 
 ## 3. Plug in Pro Micro Board
 Plug the Pro Mico into the PCB.
