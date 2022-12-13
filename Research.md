@@ -6,8 +6,8 @@
 - [cgxkb](https://github.com/cgxeiji/cgxkb/tree/main/tsbym): QMK, Trackball.
 - [Dactyl TypeSafe](https://github.com/tewtham/dactyl-typesafe): Trackball (ADNS-9800), Wireless.
 - [Mitosis](https://github.com/reversebias/mitosis): QMK, Wireless.
-- [joric/Bluetosis](https://github.com/joric/bluetosis): Bluetooth firmware for the Mitosis.
-- [geoah/Bluetosis](https://github.com/geoah/bluetosis): Bluetooth firmware for the Mitosis.
+  - [joric/Bluetosis](https://github.com/joric/bluetosis): Bluetooth firmware for the Mitosis.
+  - [geoah/Bluetosis](https://github.com/geoah/bluetosis): Bluetooth firmware for the Mitosis.
 - [Lily58](https://github.com/kata0510/Lily58): QMK/ZMK.
 - [ErgoDash](https://github.com/omkbd/ErgoDash): QMK.
 - [Dactyl ManuForm](https://github.com/abstracthat/dactyl-manuform): QMK.
