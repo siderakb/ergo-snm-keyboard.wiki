@@ -6,28 +6,32 @@ This build guide is for the ErgoSNM `Rev 1.x`.
 I didn't prepare the PCBA files for `Rev 1.x`, so you need to order the PCB and all the components, and solder them yourself.
 
 Here's a table of parts needed for the build:
-| Items                                                      | Qty | Description                                                                                                                                                                                                |
-|------------------------------------------------------------|-----|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ErgoSNM `Rev 1.x` PCB                                      | 2   |                                                                                                                                                                                                            |
-| [Pro Micro](https://www.sparkfun.com/products/12587) board | 2   | Or compatible boards, e.g.  [Elite-C](https://deskthority.net/wiki/Elite-C), [Next μ](https://github.com/ziteh/next-micro) and [RP Micro](https://github.com/ziteh/rp-micro). 3.3V version is recommended. |
-| 1N4148 diode (SOD-123 package)                             | 70  | Ghosting elimination diodes. The model number with the `W` suffix usually means SOD-123 package, i.e. 1N4148W.                                                                                             |
-| MX style switch                                            | 70  | Mechanical keyboard switches.                                                                                                                                                                              |
-| PJ-393 8P 3.5mm TRRS connector                             | 2   | Used to plug in the TRRS cable to connect the two sides.                                                                                                                                                   |
-| TL3342 4P push button                                      | 2   | Aka 5.2*5.2mm tactile switch. Used as the RESET button.                                                                                                                                                    |
-| 2.54mm 1*13P Pin socket                                    | 2   | Pro Micro board sockets. *Optional*.                                                                                                                                                                       |
-| 1k\~10kΩ resistor (0603 package, 1608 metric)              | 2   | RESET pull-up resistors. *Optional*.                                                                                                                                                                       |
-| 4.7kΩ resistor (0603 package, 1608 metric)                 | 2   | I²C pull-up resistors. *Optional*.                                                                                                                                                                         |
-| MSK-23D20-T 2P3T switch                                    | 2   | Battery switch. *Optional*.                                                                                                                                                                                |
-| JST PH2.0 2P connector                                     | 2   | Battery connector. *Optional*.                                                                                                                                                                             |
-| Kailh/Gateron MX style hot-swap socket                     | 70  | *Optional*.                                                                                                                                                                                                |
+| Items                                                       | Spec                                 | Qty | Description                                                                                                                                                                                                                                                                   |
+|-------------------------------------------------------------|--------------------------------------|-----|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ErgoSNM keyboard PCBs                                       | Rev `1.x`                            | 2   |                                                                                                                                                                                                                                                                               |
+| [Pro Micro](https://www.sparkfun.com/products/12587) boards | 3.3V/8MHz (recommended)              | 2   | Or compatible boards, e.g.  [Elite-C](https://deskthority.net/wiki/Elite-C), [Next μ](https://github.com/ziteh/next-micro), [RP Micro](https://github.com/ziteh/rp-micro), [nRFMicro](https://github.com/joric/nrfmicro) or [MDBTMicro](https://github.com/ziteh/mdbt-micro). |
+| Key switches                                                | Cherry MX style                      | 70  | Mechanical keyboard switches.                                                                                                                                                                                                                                                 |
+| Diodes                                                      | 1N4148, SOD-123 package              | 70  | Ghosting elimination diodes. The model number with the `W` suffix usually means SOD-123 package, i.e. 1N4148W.                                                                                                                                                                |
+| 3.5mm TRRS sockets                                          | PJ-393 8P                            | 2   | Used to plug in the TRRS cable to connect two half.                                                                                                                                                                                                                           |
+| RESET buttons                                               | TL3342, aka 5.2*5.2mm tactile switch | 2   |                                                                                                                                                                                                                                                                               |
+| Key switches hot-swap sockets                               | Cherry MX style                      | 70  | *Optional*                                                                                                                                                                                                                                                                    |
+| Pro Micro sockets                                           | 2.54mm 1*13P pin socket              | 2   | *Optional*                                                                                                                                                                                                                                                                    |
+| RESET pull-up resistors                                     | 1k\~10kΩ, 0603 package (1608 metric) | 2   | *Optional*                                                                                                                                                                                                                                                                    |
+| I²C pull-up resistors                                       | 4.7kΩ, 0603 package (1608 metric)    | 2   | *Optional*                                                                                                                                                                                                                                                                    |
+| Battery switches                                            | MSK-23D20-T 2P3T                     | 2   | *Optional*                                                                                                                                                                                                                                                                    |
+| Battery connectors                                          | JST PH2.0 2P                         | 2   | *Optional*                                                                                                                                                                                                                                                                    |
+
+> There are many different types of mechanical keyboard switches, such as [Cherry MX](https://deskthority.net/wiki/Cherry_MX), [Cherry MX low profile](https://deskthority.net/wiki/Cherry_MX_Low_Profile), [Kailh Choc low profile](https://deskthority.net/wiki/Alps_SKCL/SKCM_series) and [Alps](https://deskthority.net/wiki/Alps_SKCL/SKCM_series), etc. they are not completely compatible with each other. ErgoSNM `Rev 1.x` only support Cherry MX style switches and hot-swap sockets.
+
 
 # Build Steps
 Steps Summary
-1. Prepare parts
+1. [Prepare parts](#1-prepare-parts)
 2. Solder components
 3. Plug in Pro Micro board
 4. Flash & test
-5. Complete!
+5. Assemble case
+6. Complete!
 
 `Rev 1.x` PCB is reversible, meaning it can be used as either the left- or right-hand half. Some components have footprints on both sides of the PCB, you can choose any single side for soldering.
 
@@ -108,12 +112,15 @@ The specific steps may differ depending on the board you are using, the followin
 ![AVRDUDESS setup example](https://1.bp.blogspot.com/-h_kR_cbyiI0/Xu8SLCaQHQI/AAAAAAAAChU/KdGDqoghBnArI9ZTjw6yywYsBMCE1ZDmgCK4BGAsYHg/s646/AVRDUDESS-01.jpg)  
 ▲ AVRDUDESS setup example, "Port" and "Flash" path select according to the actual situation.
 
-Bootloader mode only 8 secs, which makes flashing not so easy. You can open device manager (Windows), enter bootloader mode and confirm the COM port of Pro Micro, setup this COM port for AVRDUDESS (even if this port does not exist now), enter bootloader mode again and click "Program!" to flash.
+Bootloader mode only 8 secs, which makes flashing not so easy. You can open device manager (Windows), enter bootloader mode and check the COM port of Pro Micro, setup this COM port in AVRDUDESS (even if this port does not exist now), enter bootloader mode again and click "Program!" to flash.
 
 After flashing, you can use a site like [this](https://en.key-test.ru/) or [this](https://keytest.vn/) to test the keyboard.
 
 > For more info about bootloader/DFU of Pro Micro, please refer to [this](https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide/troubleshooting-and-faq#ts-reset).
 
-## 5. Complete!
-The keyboard is ready and you can use it now!
+## 5. Assemble Case
+🚧
+
+## 6. Complete!
+The keyboard is now complete and ready to use!
 
