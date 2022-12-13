@@ -27,11 +27,11 @@ Here's a table of parts needed for the build:
 # Build Steps
 Steps Summary
 1. [Prepare parts](#1-prepare-parts)
-2. Solder components
-3. Plug in Pro Micro board
-4. Flash & test
-5. Assemble case
-6. Complete!
+2. [Solder components](#2-solder-components)
+3. [Plug in Pro Micro board](#3-plug-in-pro-micro-board)
+4. [Flash & test](#4-flash--test)
+5. [Assemble case](#5-assemble-case)
+6. [Complete!](#6-complete)
 
 `Rev 1.x` PCB is reversible, meaning it can be used as either the left- or right-hand half. Some components have footprints on both sides of the PCB, you can choose any single side for soldering.
 
