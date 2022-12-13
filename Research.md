@@ -1,3 +1,48 @@
-# Keyboards
-- [Dactyl Manuform 5x6 with trackball](https://gitlab.com/keyboards1/dm_r_track)
-  - [QMK](https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/tractyl_manuform/5x6_right), Teensy++ 2.0, PMW3360
+# Split/Ergonomics Keyboards
+- [Dactyl Manuform 5x6 with trackball](https://gitlab.com/keyboards1/dm_r_track): [QMK](https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/tractyl_manuform/5x6_right), Trackball (PMW3360), Teensy++ 2.0.
+- [Charybdis](https://github.com/Bastardkb/Charybdis): QMK, Trackball (PMW3360), Elite-C (ATmega32U4).
+- [Dilemma](https://github.com/Bastardkb/Dilemma): QMK/ZMK, **Trackpad**.
+- [keyball](https://github.com/Yowkees/keyball): QMK, Trackball (PMW3360).
+- [cgxkb](https://github.com/cgxeiji/cgxkb/tree/main/tsbym): QMK, Trackball.
+- [Dactyl TypeSafe](https://github.com/tewtham/dactyl-typesafe): Trackball (ADNS-9800), Wireless.
+- [Mitosis](https://github.com/reversebias/mitosis): QMK, Wireless.
+- [joric/Bluetosis](https://github.com/joric/bluetosis): Bluetooth firmware for the Mitosis.
+- [geoah/Bluetosis](https://github.com/geoah/bluetosis): Bluetooth firmware for the Mitosis.
+- [Lily58](https://github.com/kata0510/Lily58): QMK/ZMK.
+- [ErgoDash](https://github.com/omkbd/ErgoDash): QMK.
+- [Dactyl ManuForm](https://github.com/abstracthat/dactyl-manuform): QMK.
+- [Dactyl Manuform Mini PCB](https://github.com/Bastardkb/Dactyl-Manuform-PCB-Plate): Flexible PCB made for the Dactyl Manuform Mini.
+
+# Normal Keyboards
+- [Fuyu](https://github.com/zykrah/fuyu): QMK, RP2040.
+- [Slime88](https://github.com/zykrah/slime88): QMK, RP2040.
+- [Lot60-BLE](https://github.com/Lotlab/Lot60-BLE-Keyboard): TMK, 60%, nRF51822/nRF52810.
+- [Blu60](https://github.com/andrewcchen/blu60): 60%.
+- [nrf51822-keyboard](https://github.com/Lotlab/nrf51822-keyboard): TMK, nRF51822.
+
+# Pointing Devices
+- [Avocado55](https://github.com/J-Tech-Creations/Avocado55): QMK, Pro Micro (ATmega32U4), PMW3360.
+- [two-ball trackball](https://github.com/jfedor2/two-ball-trackball): RP2040, PMW3360.
+- [Ploopy Nano Trackball](https://github.com/ploopyco/nano-trackball): QMK, ATmega32U4, ADNS-5050.
+- [trackbowl-mk2](https://github.com/jfedor2/trackbowl-mk2): nRF52840, IMU.
+
+# Other Hardwares
+- [Ogen](https://github.com/Ariamelon/Ogen): PMW3360 breakout board.
+- [PMW3360 sensor PCB](https://github.com/Bastardkb/charybdis-pmw-3360-sensor-pcb): PMW3360 breakout board.
+- [RP2040+PMW3360](https://github.com/jfedor2/rp2040-pmw3360): PCB.
+- [Unified Daughterboard](https://github.com/Unified-Daughterboard/Unified-Daughterboard): USB daughterboard.
+- [Hub16](https://github.com/joshajohnson/Hub16): Macro pad with USB hub.
+
+# Firmwares
+- [QMK](https://github.com/qmk/qmk_firmware)
+- [ZMK](https://github.com/zmkfirmware/zmk)
+- [KMK](https://github.com/KMKfw/kmk_firmware)
+- [BlueMicro](https://github.com/jpconstantineau/BlueMicro_BLE)
+- [Keyplus](https://github.com/ahtn/keyplus)
+- [Redox](https://github.com/mattdibi/redox-w-firmware)
+- [Anne Pro Keyboard Firmware](https://github.com/ah-/anne-key)
+
+# Others
+- [MechKey](https://mechkey.org/): Keyboard list.
+- [Keebfolio](https://keebfolio.netlify.app/en/staggered/): Keyboard list.
+- [KiCAD KLE Placer](https://github.com/zykrah/kicad-kle-placer): KiCAD keyboard layout editor placer.
