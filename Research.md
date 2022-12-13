@@ -1,4 +1,4 @@
-# Split/Ergonomics Keyboards
+# Split/Ergonomic Keyboards
 - [Dactyl Manuform 5x6 with trackball](https://gitlab.com/keyboards1/dm_r_track): [QMK](https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/tractyl_manuform/5x6_right), Trackball (PMW3360), Teensy++ 2.0.
 - [Charybdis](https://github.com/Bastardkb/Charybdis): QMK, Trackball (PMW3360), Elite-C (ATmega32U4).
 - [Dilemma](https://github.com/Bastardkb/Dilemma): QMK/ZMK, **Trackpad**.
