@@ -35,6 +35,7 @@
 
 # Firmwares
 - [QMK](https://github.com/qmk/qmk_firmware)
+  - [Vial QMK](https://github.com/vial-kb/vial-qmk)
 - [ZMK](https://github.com/zmkfirmware/zmk)
 - [KMK](https://github.com/KMKfw/kmk_firmware)
 - [TMK](https://github.com/tmk/tmk_keyboard)
