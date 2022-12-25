@@ -47,6 +47,7 @@
 # Others
 - [MechKey](https://mechkey.org/): Keyboard list.
 - [Keebfolio](https://keebfolio.netlify.app/en/staggered/): Keyboard list.
+- [KeymapDB](https://keymapdb.com/): Database of keymaps for programmable keyboards.
 - [KiCAD KLE Placer](https://github.com/zykrah/kicad-kle-placer): KiCad plugin to place switch footprints based on [keyboard layout editor (KLE)](http://www.keyboard-layout-editor.com/).
 - [KiCAD JLCPCB tools](https://github.com/Bouni/kicad-jlcpcb-tools): KiCad plugin to generate BOM + CPL files for JLCPCB.
 - [Keyboard Mounting Styles](https://www.keyboard.university/200-courses/keyboard-mounting-styles-4lpp7)
