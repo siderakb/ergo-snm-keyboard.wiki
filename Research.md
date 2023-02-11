@@ -52,3 +52,4 @@
 - [KiCAD JLCPCB tools](https://github.com/Bouni/kicad-jlcpcb-tools): KiCad plugin to generate BOM + CPL files for JLCPCB.
 - [Keyboard Mounting Styles](https://www.keyboard.university/200-courses/keyboard-mounting-styles-4lpp7)
 - [The Case of the Wayward Elite-C](https://medium.com/@keebio/the-case-of-the-wayward-elite-c-73f0fd691f88#3bf5): Split keyboard USB VBUS detection.
+- [Convert KLE to QMK info.json (QMK Firmware)](https://qmk.fm/converter/)
