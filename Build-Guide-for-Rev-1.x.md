@@ -1,4 +1,4 @@
-🚧 WIP
+⚠️ `Rev 1.x` is actually an experimental version, and is NOT recommended for general use.
 
 This build guide is for the ErgoSNM `Rev 1.x`.
 
@@ -30,8 +30,7 @@ Steps Summary
 2. [Solder components](#2-solder-components)
 3. [Plug in Pro Micro board](#3-plug-in-pro-micro-board)
 4. [Flash & test](#4-flash--test)
-5. [Assemble case](#5-assemble-case)
-6. [Complete!](#6-complete)
+5. [Complete!](#5-complete)
 
 `Rev 1.x` PCB is reversible, meaning it can be used as either the left- or right-hand half. Some components have footprints on both sides of the PCB, you can choose any single side for soldering.
 
@@ -118,9 +117,6 @@ After flashing, you can use a site like [this](https://en.key-test.ru/) or [this
 
 > For more info about bootloader/DFU of Pro Micro, please refer to [this](https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide/troubleshooting-and-faq#ts-reset).
 
-## 5. Assemble Case
-🚧
-
-## 6. Complete!
+## 5. Complete!
 The keyboard is now complete and ready to use!
 
