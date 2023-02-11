@@ -1,5 +1,5 @@
 
-Welcome to the *ErgoSNM Keyboard* WiKi!
+Welcome to the *ErgoSNM Keyboard* Wiki!
 
 # Related Repository
 
