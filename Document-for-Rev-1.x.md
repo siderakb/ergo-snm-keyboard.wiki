@@ -24,7 +24,7 @@ Here's a table of parts needed for the build:
 > There are many different types of mechanical keyboard switches, such as [Cherry MX](https://deskthority.net/wiki/Cherry_MX), [Cherry MX low profile](https://deskthority.net/wiki/Cherry_MX_Low_Profile), [Kailh Choc low profile](https://deskthority.net/wiki/Alps_SKCL/SKCM_series) and [Alps](https://deskthority.net/wiki/Alps_SKCL/SKCM_series), etc. they are not completely compatible with each other. ErgoSNM `Rev 1.x` only support Cherry MX style switches and hot-swap sockets.
 
 
-# Build Steps
+# Build Guide
 Steps Summary
 1. [Prepare parts](#1-prepare-parts)
 2. [Solder components](#2-solder-components)
