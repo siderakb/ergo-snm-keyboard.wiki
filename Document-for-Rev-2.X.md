@@ -17,4 +17,10 @@
 
 # Parts List
 
+## PCB and Electronic Components
+
+## Case and Others
+
 # Build Guide
+
+Steps summary:
