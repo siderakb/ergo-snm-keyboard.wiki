@@ -1,4 +1,6 @@
-These docs and files without warranty of any kind, express or implied. Use at your own risk.
+These docs and files without warranty of any kind, express or implied.  
+Including but not limited to manufacturing, assembly, procurement and use at your own risk.  
+It is recommended to check yourself before manufacturing and use.
 
 For the full statement, please see [LICENSE](https://github.com/ziteh/ergo-snm-keyboard/blob/main/LICENSE).
 
