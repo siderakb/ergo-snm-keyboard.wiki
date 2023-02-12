@@ -3,6 +3,7 @@
 # Features
 1. 64 keys in total, left half has 29+6 keys, right half has 29 keys.
 1. Trackball to control mouse cursor and scroll wheel, powered by [PMW3360DM-T2QU](https://www.pixart.com/products-detail/10/PMW3360DM-T2QU) optical mouse sensor.
+1. Support Cherry MX style key switches and hot-swap sockets.
 1. Column-staggered layout.
 1. Uses the [Raspberry Pi RP2040](https://www.raspberrypi.com/products/rp2040/) MCU, with 16MB (128Mb) external flash.
 1. SRV05-4 chip for USB ESD (Electrostatic discharge) protection.
