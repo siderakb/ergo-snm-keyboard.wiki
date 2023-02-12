@@ -1,0 +1,2 @@
+- [Home](https://github.com/ziteh/ergo-snm-keyboard/wiki)
+- [Build Guide for Rev 1.x](https://github.com/ziteh/ergo-snm-keyboard/wiki/Build-Guide-for-Rev-1.x)
