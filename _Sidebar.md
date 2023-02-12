@@ -1,4 +1,6 @@
 - [Home](https://github.com/ziteh/ergo-snm-keyboard/wiki)
-- [Build Guide for Rev 1.x](https://github.com/ziteh/ergo-snm-keyboard/wiki/Build-Guide-for-Rev-1.x)
+- Rev 2.x
+- Rev 1.x
+  - [Build Guide](https://github.com/ziteh/ergo-snm-keyboard/wiki/Build-Guide-for-Rev-1.x)
 - [Research](https://github.com/ziteh/ergo-snm-keyboard/wiki/Research)
-- [Disclaimer & License](/Disclaimer-&-License)
+- [Disclaimer & License](https://github.com/ziteh/ergo-snm-keyboard/wiki/Disclaimer-&-License)
