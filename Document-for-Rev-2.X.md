@@ -19,6 +19,38 @@
 
 ## PCB and Electronic Components
 
+Since the parts of the left and right halves of the PCB are identical, the following table only lists the quantities required for one half, please multiple by 2 when actually manufacturing both halves.
+
+| Qty | Value          | Footprint                           | Designator      | JLCPCB#    | MFR. Part#           | Basic Parts\*      |
+| --- | -------------- | ----------------------------------- | --------------- | ---------- | -------------------- | ------------------ |
+| 3   | 5.1k           | 0402 (1005 Metric)                  | R1,R2,R4        | C25905     | 0402WGF5101TCE       | :heavy_check_mark: |
+| 3   | 1k             | 0402 (1005 Metric)                  | R3,R7,R9        | C11702     | 0402WGF1001TCE       | :heavy_check_mark: |
+| 2   | 27             | 0603 (1608 Metric)                  | R5,R6           | C25190     | 0603WAF270JT5E       | :heavy_check_mark: |
+| 2   | 10k            | 0402 (1005 Metric)                  | R8,R10          | C25744     | 0402WGF1002TCE       | :heavy_check_mark: |
+| 4   | 1uF            | 0402 (1005 Metric)                  | C1,C2,C8,C16    | C52923     | CL05A105KA5NQNC      | :heavy_check_mark: |
+| 10  | 100nF          | 0402 (1005 Metric)                  | C3,C6,C7,C9~C15 | C307331    | CL05B104KB54PNC      | :heavy_check_mark: |
+| 2   | 20pF           | 0402 (1005 Metric)                  | C4,C5           | C1554      | 0402CG200J500NT      | :heavy_check_mark: |
+| 1   | 500mA, 6V      | 0805 (2012 Metric)                  | F1              | C269104    | SMD0805B050TF        | :x:                |
+| 1   | RT9013-33GB    | SOT-23-5                            | U1              | C47773     | RT9013-33GB          | :x:                |
+| 1   | SRV05-4        | SOT-23-6                            | U2              | C85364     | SRV05-4-P-T7         | :heavy_check_mark: |
+| 1   | W25Q128JVS     | SOIC-8 5.23x5.23mm P1.27mm          | U3              | C97521     | W25Q128JVSIQ         | :heavy_check_mark: |
+| 1   | RP2040         | QFN-56-1EP 7x7mm P0.4mm EP3.2x3.2mm | U4              | C2040      | RP2040               | :x:                |
+| 1   | 12MHz          | 3225 4Pin (3.2x2.5mm)               | Y1              | C9002      | X322512MSB4SI        | :heavy_check_mark: |
+| 29  | 1N4148         | SOD-123                             | D1~D29          | C81598     | 1N4148W              | :heavy_check_mark: |
+| 1   | Red LED        | 0603 (1608 Metric)                  | LD1             | C2286      | KT-0603R             | :heavy_check_mark: |
+| 2   | RESET & BOOT   | SW_SPST_TL3342                      | SW1,SW2         | C318884    | TS-1187A-B-A-B       | :heavy_check_mark: |
+| 29  | Switch         | Cherry MX style hot-swap socket     | KEY1~KEY29      | C2803348\* | CPG151101S11         | :x:                |
+| 2\* | USB Type-C 16P | HRO TYPE-C-31-M-12                  | J1,J2           | C165948    | TYPE-C-31-M-12       | :x:                |
+| 1\* | 3.5mm TRRS 8P  | PJ-393 8P TRRS                      | J3              | C668609    | PJ-393 8PJ           | :x:                |
+| 1   | Conn 01x08     | JST GH1.25mm 8P Horizontal          | J4              | C265111    | SM08B-GHS-TB(LF)(SN) | :x:                |
+
+- *Basic Part* means no additional manual feeding charge for these parts when using JLCPCB's PCBA services. Parts that are not *Basic* are *Extended*.
+- I have not actually used PCBA service to solder hot-swap sockets (C2803348).
+- One of the 2 USBs is used for connecting to the computer, and the other one is used to connect the other half of the keyboard. To connect the two halves of the keyboard, you can choose either USB or TRRS connector:
+  - If you choose to use TRRS, then each half requires 1 USB and 1 TRRS.
+  - If you choose to use USB, then each half requires 2 USB and no TRRS.
+- The above information may change over time, please refer to the actual situation.
+
 ## Case and Others
 
 # Build Guide
