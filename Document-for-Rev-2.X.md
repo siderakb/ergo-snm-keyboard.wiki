@@ -1,7 +1,7 @@
 🚧 WIP 🚧
 
 # Features
-1. 64 keys in total, left half has 29+6 keys, right half has 29 keys.
+1. 64 keys in total, left half (with thumb cluster) 29+6 keys, right half (with trackball) 29 keys.
 1. Trackball to control mouse cursor and scroll wheel, powered by [PMW3360DM-T2QU](https://www.pixart.com/products-detail/10/PMW3360DM-T2QU) optical mouse sensor.
 1. Support Cherry MX style key switches and hot-swap sockets.
 1. Column-staggered layout.
