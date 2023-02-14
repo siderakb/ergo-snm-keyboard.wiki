@@ -19,7 +19,7 @@
 
 ## PCB and Electronic Components
 
-Since the parts of the left and right halves of the PCB are identical, the following table only lists the quantities required for one half, please multiple by 2 when actually manufacturing both halves.
+Since the parts of the left and right PCB are identical, the following table only lists the quantities required for one half, please multiple by 2 when actually manufacturing both halves.
 
 | Qty | Value          | Footprint                           | Designator      | JLCPCB#    | MFR. Part#           | Basic Parts\*      |
 | --- | -------------- | ----------------------------------- | --------------- | ---------- | -------------------- | ------------------ |
@@ -46,7 +46,7 @@ Since the parts of the left and right halves of the PCB are identical, the follo
 
 - *Basic Part* means no additional manual feeding charge for these parts when using JLCPCB's PCBA services. Parts that are not *Basic* are *Extended*.
 - I have not actually used PCBA service to solder hot-swap sockets (C2803348).
-- One of the 2 USBs is used for connecting to the computer, and the other one is used to connect the other half of the keyboard. To connect the two halves of the keyboard, you can choose either USB or TRRS connector:
+- One of the 2 USBs is used for connecting to the computer, and the other one is used to connect the other half of the keyboard. To connect the two halves, you can choose either USB or TRRS connector:
   - If you choose to use TRRS, then each half requires 1 USB and 1 TRRS.
   - If you choose to use USB, then each half requires 2 USB and no TRRS.
 - The above information may change over time, please refer to the actual situation.
