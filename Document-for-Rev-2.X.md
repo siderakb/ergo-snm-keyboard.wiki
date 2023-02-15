@@ -26,7 +26,7 @@ Each of the following PCBs requires one:
   - [Left](https://github.com/ziteh/ergo-snm-keyboard/tree/main/ErgoSNM_Keyboard/rev2/left)
   - [Right](https://github.com/ziteh/ergo-snm-keyboard/tree/main/ErgoSNM_Keyboard/rev2/right)
 - [Thumb cluster](https://github.com/ziteh/ergo-snm-keyboard/tree/main/ErgoSNM_Keyboard/rev2/thumb_cluster)
-- [Trackball board (i.e. PMW3360 PCB)](https://github.com/ziteh/pmw3360-pcb).
+- [Trackball board](https://github.com/ziteh/pmw3360-pcb) (i.e. PMW3360 PCB).
 
 ### Main Board
 
@@ -64,7 +64,7 @@ Since the parts of the left and right PCB are identical, the following table onl
 
 ### Thumb Cluster
 
-| Qty | Value      | Footprint                       | Designator | JLCPCB#    | MFR. Part#           | Basic Parts\*      |
+| Qty | Value      | Footprint                       | Designator | JLCPCB#    | MFR. Part#           | Basic Parts        |
 | --- | ---------- | ------------------------------- | ---------- | ---------- | -------------------- | ------------------ |
 | 6   | 1N4148     | SOD-123                         | D1~D6      | C81598     | 1N4148W              | :heavy_check_mark: |
 | 6*   | Switch     | Cherry MX style hot-swap socket | KEY1~KEY6  | C2803348\* | CPG151101S11         | :x:                |
@@ -75,7 +75,7 @@ Since the parts of the left and right PCB are identical, the following table onl
 - I have not actually used PCBA service to solder hot-swap sockets (C2803348).
 - If you want to use encoder, only 5 switches can be mounted. Encoder `EC1` and `KEY3` share the same position.
 
-### Trackball Board (i.e. PMW3360 PCB)
+### Trackball Board
 
 Please refer to [pmw3360-pcb](https://github.com/ziteh/pmw3360-pcb).
 
