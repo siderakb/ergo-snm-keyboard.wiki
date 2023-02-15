@@ -22,15 +22,17 @@
 All electronic components required for PCBs are listed here.
 
 Each of the following PCBs requires one:
-- Main board
+- Main boards
   - [Left](https://github.com/ziteh/ergo-snm-keyboard/tree/main/ErgoSNM_Keyboard/rev2/left)
   - [Right](https://github.com/ziteh/ergo-snm-keyboard/tree/main/ErgoSNM_Keyboard/rev2/right)
 - [Thumb cluster](https://github.com/ziteh/ergo-snm-keyboard/tree/main/ErgoSNM_Keyboard/rev2/thumb_cluster)
 - [Trackball board](https://github.com/ziteh/pmw3360-pcb) (i.e. PMW3360 PCB).
 
-### Main Board
+### Main Boards
 
 Since the parts of the left and right PCB are identical, the following table only lists the quantities required for one half, please multiple by 2 when actually manufacturing both halves.
+
+If you use PCBA service, you don't have to prepare and solder most or even all of the following parts yourself.
 
 | Qty | Value          | Footprint                           | Designator      | JLCPCB#    | MFR. Part#           | Basic Parts\*      |
 | --- | -------------- | ----------------------------------- | --------------- | ---------- | -------------------- | ------------------ |
@@ -64,6 +66,8 @@ Since the parts of the left and right PCB are identical, the following table onl
 
 ### Thumb Cluster
 
+I did not prepare the PCBA files (i.e. BOM and CPL) for thumb cluster, if you need, try [Bouni/kicad-jlcpcb-tools](https://github.com/Bouni/kicad-jlcpcb-tools).
+
 | Qty | Value      | Footprint                       | Designator | JLCPCB#    | MFR. Part#           | Basic Parts        |
 | --- | ---------- | ------------------------------- | ---------- | ---------- | -------------------- | ------------------ |
 | 6   | 1N4148     | SOD-123                         | D1~D6      | C81598     | 1N4148W              | :heavy_check_mark: |
@@ -71,7 +75,6 @@ Since the parts of the left and right PCB are identical, the following table onl
 | 1   | Conn 01x08 | JST GH1.25mm 8P Horizontal      | J1         | C265111    | SM08B-GHS-TB(LF)(SN) | :x:                |
 | 1*   | Encoder    | Alps EC11E-Switch Vertical      | EC1        | --         | --                   | --                 |
 
-- I did not prepare the PCBA file (i.e. BOM and CPL) for thumb cluster, if you need, try [Bouni/kicad-jlcpcb-tools](https://github.com/Bouni/kicad-jlcpcb-tools).
 - I have not actually used PCBA service to solder hot-swap sockets (C2803348).
 - If you want to use encoder, only 5 switches can be mounted. Encoder `EC1` and `KEY3` share the same position.
 
