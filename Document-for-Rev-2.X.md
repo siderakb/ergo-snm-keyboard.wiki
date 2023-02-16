@@ -32,7 +32,7 @@ Each of the following PCBs requires one:
 
 Since the parts of the left and right PCB are identical, the following table only lists the quantities required for one half, please multiple by 2 when actually manufacturing both halves.
 
-If you use PCBA service, you don't have to prepare and solder most or even all of the following parts yourself.
+If you use PCBA service, you **don't have to prepare and solder** most or even all of the following parts yourself.
 
 | Qty | Value          | Footprint                           | Designator      | JLCPCB#    | MFR. Part#           | Basic Parts\*      |
 | --- | -------------- | ----------------------------------- | --------------- | ---------- | -------------------- | ------------------ |
@@ -83,6 +83,17 @@ I did not prepare the PCBA files (i.e. BOM and CPL) for thumb cluster, if you ne
 Please refer to [pmw3360-pcb](https://github.com/ziteh/pmw3360-pcb).
 
 ## Case and Others
+
+| Qty | Part                                     | Description |
+| --- | ---------------------------------------- | ----------- |
+| 1   | Case set (left + right)                  |             |
+| 1   | Plate set (left + right + thumb cluster) |             |
+| 1   | Trackball                                |             |
+| 3   | Ball transfer units (BTUs)               |             |
+| 1   | TRS/TRRS/USB Type-C cable                |             |
+| 2   | JST GH1.25 8P cables                     |             |
+| 24  | M2 Insert nuts                           |             |
+| 24  | M2 × 5mm screws                          |             |
 
 # Build Guide
 
