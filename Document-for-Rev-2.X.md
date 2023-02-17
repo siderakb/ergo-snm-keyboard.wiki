@@ -77,7 +77,7 @@ I did not prepare the PCBA files (i.e. BOM and CPL) for thumb cluster, if you ne
 | 1*   | Encoder    | Alps EC11E-Switch Vertical      | EC1        | --         | --                   | --                 |
 
 - I have not actually used PCBA service to solder hot-swap sockets (C2803348).
-- If you want to use encoder, only 5 switches can be mounted. Encoder `EC1` and `KEY3` share the same position.
+- If you want to use encoder, only 5 switches can be insert, encoder `EC1` and `KEY3` share the same position. The two larger mounting pins on the encoder must be cliped.
 
 ### Trackball Board
 
