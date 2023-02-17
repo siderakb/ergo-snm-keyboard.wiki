@@ -99,3 +99,11 @@ Please refer to [pmw3360-pcb](https://github.com/ziteh/pmw3360-pcb).
 # Build Guide
 
 Steps summary:
+1. Prepare parts
+1. Solder
+1. Connect the cables
+1. Flash firmware
+1. Test
+1. Assemble
+1. Edit keymap
+1. Complete
