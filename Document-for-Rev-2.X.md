@@ -5,7 +5,8 @@
 1. Trackball to control mouse cursor and scroll wheel, powered by [PMW3360DM-T2QU](https://www.pixart.com/products-detail/10/PMW3360DM-T2QU) optical mouse sensor.
 1. Support Cherry MX style key switches and hot-swap sockets.
 1. Column-staggered layout.
-1. Uses the [Raspberry Pi RP2040](https://www.raspberrypi.com/products/rp2040/) MCU, with 16MB (128Mb) external flash.
+1. Support [Vial](https://get.vial.today/), edit keymap and configuring your keyboard in real time.
+1. Uses the [Raspberry Pi RP2040](https://www.raspberrypi.com/products/rp2040/) ARM Cortex-M0+ MCU, with 16MB (128Mb) external flash.
 1. SRV05-4 chip for USB ESD (Electrostatic discharge) protection.
 1. Resettable fuse to prevent power short circuit and/or overcurrent.
 1. RESET and BOOT buttons for RP2040.
