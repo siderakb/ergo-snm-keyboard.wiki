@@ -1,6 +1,10 @@
 
 Welcome to the *ErgoSNM Keyboard* Wiki!
 
+# Videos
+
+Development process [YouTube playlist](https://youtube.com/playlist?list=PL1kBTdTo-vGbdUH9_YovZvkGXuNMB03fa).
+
 # Related Repositories
 
 - Hardware
@@ -13,4 +17,3 @@ Welcome to the *ErgoSNM Keyboard* Wiki!
 - Firmware
   - [vial-qmk](https://github.com/ziteh/vial-qmk/tree/ergosnm/rev2): The [Vial QMK](https://get.vial.today/) firmware for ErgoSNM.
   - [ergo-snm-keyboard-qmk](https://github.com/ziteh/ergo-snm-keyboard-qmk): The [QMK](https://github.com/qmk/qmk_firmware) edition firmware for ErgoSNM.
-
