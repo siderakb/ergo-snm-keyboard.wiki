@@ -13,6 +13,8 @@
 - [ErgoDash](https://github.com/omkbd/ErgoDash): QMK.
 - [Dactyl ManuForm](https://github.com/abstracthat/dactyl-manuform): QMK.
 - [Dactyl Manuform Mini PCB](https://github.com/Bastardkb/Dactyl-Manuform-PCB-Plate): Flexible PCB made for the Dactyl Manuform Mini.
+- [Angry Miao - AM HATSU](https://www.angrymiao.com/am-hatsu/) Wireless.
+- [VHD DESIGNER KEYBOARD](https://www.vexc-how-design.com/overview): Wireless.
 
 # Normal Keyboards
 - [Fuyu](https://github.com/zykrah/fuyu): QMK, RP2040.
@@ -26,6 +28,7 @@
 - [two-ball trackball](https://github.com/jfedor2/two-ball-trackball): RP2040, PMW3360.
 - [Ploopy Nano Trackball](https://github.com/ploopyco/nano-trackball): QMK, ATmega32U4, ADNS-5050.
 - [trackbowl-mk2](https://github.com/jfedor2/trackbowl-mk2): nRF52840, IMU.
+- [TrackPoint Hardware - Deskthority wiki](https://deskthority.net/wiki/TrackPoint_Hardware).
 
 # Other Hardwares
 - [Ogen](https://github.com/Ariamelon/Ogen): PMW3360 breakout board.
@@ -54,3 +57,4 @@
 - [Keyboard Mounting Styles](https://www.keyboard.university/200-courses/keyboard-mounting-styles-4lpp7)
 - [The Case of the Wayward Elite-C](https://medium.com/@keebio/the-case-of-the-wayward-elite-c-73f0fd691f88#3bf5): Split keyboard USB VBUS detection.
 - [Convert KLE to QMK info.json (QMK Firmware)](https://qmk.fm/converter/)
+- 
