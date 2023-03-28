@@ -104,18 +104,18 @@ Please refer to [pmw3360-pcb](https://github.com/ziteh/pmw3360-pcb).
 # Build Guide
 
 Steps summary:
-1. [Prepare parts](#prepare_parts)
-1. [Solder]()
-1. [Connect the cables]()
-1. [Flash firmware]()
-1. [Test]()
-1. [Assemble]()
-1. [Edit keymap]()
-1. [Complete]()
+1. [Prepare parts](#prepare-parts)
+1. [Solder](#solder)
+1. [Connect the cables](#connect-the-cables)
+1. [Flash firmware](#flash-firmware)
+1. [Test](#test)
+1. [Assemble](#assemble)
+1. [Edit keymap](#edit-keymap)
+1. [Complete](#complete)
 
 ## Prepare Parts
 
-Please refer to [Parts List](#parts_list) and prepare all the required pares.
+Please refer to [Parts List](#parts-list) and prepare all the required pares.
 
 ## Solder
 
@@ -137,6 +137,31 @@ Solder hot-swap sockets with incorrect placement will block the hole.
 ## Connect the Cables
 
 ## Flash firmware
+
+There are two way to flash firmware:
+- Copy `.uf2` file.
+  1. Prepare `.uf2` firmware file.
+  2. Enter DFU mode.
+  3. Copy and paste `.uf2` file to the `RPI-RP2` device.
+- QMK CLI
+  1. Git clone [firmware repo](https://github.com/ziteh/vial-qmk), checkout to `zite/ergosnm` branch.
+  2. Open [QMK MSYS](https://msys.qmk.fm/) (or your preferred terminal).
+  3. Flash via commands, e.g. `qmk flash -kb zite/ergosnm -km vial`, or `make zite/ergosnm:vial:flash`.
+  4. Enter DFU mode. If you have other keyboards, you can also enter DFU mode before executing the command.
+
+Whichever way you use, you will need to enter the DFU (Bootloader) mode before actually flash. You can enter DFU mode by any of the following methods:
+- Connect keyboard to computer, and double-tap RESET button.
+- Connect keyboard to computer, holding down the BOOT button, toggle RESET button once, then release the BOOT button.
+- Disconnecting the USB cable of keyboard, holding down the BOOT button, release the BOOT button after connecting keyboard to computer.
+
+If the DFU mode is entered successfully, the keyboard will appear as a USB mass storage device under the name `RPI-RP2`.
+
+> For more infomation, please refer to [QMK: Flashing Firmware](https://docs.qmk.fm/#/newbs_flashing) and [QMK: Raspberry Pi RP2040 UF2](https://docs.qmk.fm/#/flashing?id=raspberry-pi-rp2040-uf2).
+
+If you need build/compile firmware, follow the steps:
+1. Git clone [firmware repo](https://github.com/ziteh/vial-qmk), checkout to `zite/ergosnm` branch.
+2. Open [QMK MSYS](https://msys.qmk.fm/) (or your preferred terminal).
+3. Build via command: `make zite/ergosnm:vial`. You may need to additionally install *make*.
 
 ## Test
 
