@@ -2,10 +2,10 @@
 
 # Features
 1. 64 keys in total, left half (with thumb cluster) 29+6 keys, right half (with trackball) 29 keys.
-1. Trackball to control mouse cursor and scroll wheel, powered by [PMW3360DM-T2QU](https://www.pixart.com/products-detail/10/PMW3360DM-T2QU) optical mouse sensor.
+1. Trackball for mouse cursor and scroll wheel, powered by [PMW3360DM-T2QU](https://www.pixart.com/products-detail/10/PMW3360DM-T2QU) optical mouse sensor.
 1. Support Cherry MX style key switches and hot-swap sockets.
 1. Column-staggered layout.
-1. Support [Vial](https://get.vial.today/), edit keymap and configuring your keyboard in real time.
+1. Support [Vial](https://get.vial.today/), edit keymap and configuring keyboard in real time.
 1. Uses the [Raspberry Pi RP2040](https://www.raspberrypi.com/products/rp2040/) ARM Cortex-M0+ MCU, with 16MB (128Mb) external flash.
 1. SRV05-4 chip for USB ESD (Electrostatic discharge) protection.
 1. Resettable fuse to prevent power short circuit and/or overcurrent.
@@ -14,7 +14,7 @@
 1. Either TRRS/TRS or USB Type-C can be selected for two halves communication cable connector.
 1. SWD and USB D+/- pads for debugging (*left half only*).
 1. 500mA 3.3V LDO regulator.
-1. Support JLCPCB's PCBA services, no need to solder parts yourself.
+1. JLCPCB's PCBA service available, no need to solder parts yourself.
 
 # Parts List
 
@@ -53,17 +53,19 @@ If you use PCBA service, you **don't have to prepare and solder** most or even a
 | 29  | 1N4148         | SOD-123                             | D1~D29          | C81598     | 1N4148W              | :heavy_check_mark: |
 | 1   | Red LED        | 0603 (1608 Metric)                  | LD1             | C2286      | KT-0603R             | :heavy_check_mark: |
 | 2   | RESET & BOOT   | SW_SPST_TL3342                      | SW1,SW2         | C318884    | TS-1187A-B-A-B       | :heavy_check_mark: |
-| 29  | Switch         | Cherry MX style hot-swap socket     | KEY1~KEY29      | C2803348\* | CPG151101S11         | :x:                |
+| 29  | Switch         | Cherry MX style hot-swap socket     | KEY1~KEY29      | C2803348   | CPG151101S11         | :x:                |
 | 2\* | USB Type-C 16P | HRO TYPE-C-31-M-12                  | J1,J2           | C165948    | TYPE-C-31-M-12       | :x:                |
 | 1\* | 3.5mm TRRS 8P  | PJ-393 8P TRRS                      | J3              | C668609    | PJ-393 8PJ           | :x:                |
-| 1   | Conn 01x08     | JST GH1.25mm 8P Horizontal          | J4              | C265111    | SM08B-GHS-TB(LF)(SN) | :x:                |
+| 1   | Conn 01x08     | 0.5mm Pitch 8P FPC/FFC Connector    | J4              | C2856797   | FPC-05F-8PH20        | :x:                |
 
 - *Basic Part* means no additional manual feeding charge for these parts when using JLCPCB's PCBA services. Parts that are not *Basic* are *Extended*.
-- I have not actually used PCBA service to solder hot-swap sockets (C2803348).
-- One of the 2 USBs is used for connecting to the computer, and the other one is used to connect the other half of the keyboard. To connect the two halves, you can choose either USB or TRRS connector:
-  - If you choose to use TRRS, then each half requires 1 USB and 1 TRRS.
-  - If you choose to use USB, then each half requires 2 USB and no TRRS.
+- One of the 2 USBs is used for connecting to the computer, and the other one is used to connect the other half of the keyboard. To connect the two halves, you can choose either USB or TRRS/TRS connector:
+  - If you choose to use TRRS/TRS, then each half requires 1 USB and 1 TRRS/TRS.
+  - If you choose to use USB, then each half requires 2 USB and no TRRS/TRS.
+- If you want to save some money, you can consider not using PCBA service soldering `U1`, `F1` and `J1`\~`J4` (all are *Extended* parts), there parts are not very difficult to solder by soldering iron, and cheap to buy separately.
 - The above information may change over time, please refer to the actual situation.
+
+> For `v2.0`, `J4` is JST GH1.25 8P connector (Mfr. Part No: *SM08B-GHS-TB(LF)(SN)*), please refer to the schematic for wiring sequence.
 
 ### Thumb Cluster
 
@@ -72,12 +74,13 @@ I did not prepare the PCBA files (i.e. BOM and CPL) for thumb cluster, if you ne
 | Qty | Value      | Footprint                       | Designator | JLCPCB#    | MFR. Part#           | Basic Parts        |
 | --- | ---------- | ------------------------------- | ---------- | ---------- | -------------------- | ------------------ |
 | 6   | 1N4148     | SOD-123                         | D1~D6      | C81598     | 1N4148W              | :heavy_check_mark: |
-| 6*   | Switch     | Cherry MX style hot-swap socket | KEY1~KEY6  | C2803348\* | CPG151101S11         | :x:                |
-| 1   | Conn 01x08 | JST GH1.25mm 8P Horizontal      | J1         | C265111    | SM08B-GHS-TB(LF)(SN) | :x:                |
-| 1*   | Encoder    | Alps EC11E-Switch Vertical      | EC1        | --         | --                   | --                 |
+| 6*  | Switch     | Cherry MX style hot-swap socket | KEY1~KEY6  | C2803348   | CPG151101S11         | :x:                |
+| 1   | Conn 01x08 | 0.5mm Pitch 8P FPC/FFC Connector | J1         | C2856797   | FPC-05F-8PH20        | :x:                |
+| 1*  | Encoder    | Alps EC11E-Switch Vertical      | EC1        | --         | --                   | --                 |
 
-- I have not actually used PCBA service to solder hot-swap sockets (C2803348).
 - If you want to use encoder, only 5 switches can be insert, encoder `EC1` and `KEY3` share the same position. The two larger mounting pins on the encoder must be cliped.
+
+> For `v2.0`, `J1` is JST GH1.25 8P connector (Mfr. Part No: *SM08B-GHS-TB(LF)(SN)*), please refer to the schematic for wiring sequence.
 
 ### Trackball Board
 
@@ -89,21 +92,58 @@ Please refer to [pmw3360-pcb](https://github.com/ziteh/pmw3360-pcb).
 | --- | ---------------------------------------- | ----------- |
 | 1   | Case set (left + right)                  |             |
 | 1   | Plate set (left + right + thumb cluster) |             |
-| 1   | Trackball                                |             |
+| 1   | Trackball                                | Diameter 40mm      |
 | 3   | Ball transfer units (BTUs)               |             |
 | 1   | TRS/TRRS/USB Type-C cable                |             |
-| 2   | JST GH1.25 8P cables                     |             |
+| 2   | 0.5mm Pitch 8P FPC/FFC Same Side Cables  |             |
 | 24  | M2 Insert nuts                           |             |
 | 24  | M2 × 5mm screws                          |             |
+
+> For `v2.0`, use JST GH1.25 8P cable instead of FPC/FFC cable, please refer to the schematic for wiring sequence.
 
 # Build Guide
 
 Steps summary:
-1. Prepare parts
-1. Solder
-1. Connect the cables
-1. Flash firmware
-1. Test
-1. Assemble
-1. Edit keymap
-1. Complete
+1. [Prepare parts](#prepare_parts)
+1. [Solder]()
+1. [Connect the cables]()
+1. [Flash firmware]()
+1. [Test]()
+1. [Assemble]()
+1. [Edit keymap]()
+1. [Complete]()
+
+## Prepare Parts
+
+Please refer to [Parts List](#parts_list) and prepare all the required pares.
+
+## Solder
+
+If you use JLCPCB's PCBA service, most of the parts should not need to solder by yourself, but there are still some parts that need to solder manually.
+
+The parts that need attention are diodes (1N4148) and switch hot-swap sockers.
+
+Diodes are unidirectional, solder them in the incorrect direction will make the keyboard not work. Please note which side is anode (+) and which side is cathode (-).  
+The cathode side is marked by lines on the diodes, and the other side is the anode. On the PCB, there is also a line marked on the cathode side. Please solder each diode respectively according to its polarity mark on the PCB.
+
+<a href="https://i.imgur.com/CU7DXw2.jpg"><img src="https://i.imgur.com/CU7DXw2.jpg" width="480"></a>  
+▲ Diode polarity marking.
+
+Solder hot-swap sockets with incorrect placement will block the hole.
+
+<a href="https://i.imgur.com/y9A23bO.jpg"><img src="https://i.imgur.com/y9A23bO.jpg" width="480"></a>  
+▲ Hot-swap sockets placement.
+
+## Connect the Cables
+
+## Flash firmware
+
+## Test
+
+## Assemble
+
+## Edit Keymap
+
+## Complete
+
+Congratulations on getting a new keyboard🎉
