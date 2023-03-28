@@ -136,7 +136,12 @@ Solder hot-swap sockets with incorrect placement will block the hole.
 
 ## Connect the Cables
 
-## Flash firmware
+## Flash Firmware
+
+Firmware can be downloaded on [Releases](https://github.com/ziteh/ergo-snm-keyboard/releases) page. If you need build/compile firmware, follow the steps:
+1. Git clone [firmware repo](https://github.com/ziteh/vial-qmk), checkout to `zite/ergosnm` branch.
+2. Open [QMK MSYS](https://msys.qmk.fm/) or your preferred terminal.
+3. Build via command: `make zite/ergosnm:vial`. You may need to additionally install *make*.
 
 There are two way to flash firmware:
 - Copy `.uf2` file.
@@ -145,7 +150,7 @@ There are two way to flash firmware:
   3. Copy and paste `.uf2` file to the `RPI-RP2` device.
 - QMK CLI
   1. Git clone [firmware repo](https://github.com/ziteh/vial-qmk), checkout to `zite/ergosnm` branch.
-  2. Open [QMK MSYS](https://msys.qmk.fm/) (or your preferred terminal).
+  2. Open [QMK MSYS](https://msys.qmk.fm/) or your preferred terminal.
   3. Flash via commands, e.g. `qmk flash -kb zite/ergosnm -km vial`, or `make zite/ergosnm:vial:flash`.
   4. Enter DFU mode. If you have other keyboards, you can also enter DFU mode before executing the command.
 
@@ -157,11 +162,6 @@ Whichever way you use, you will need to enter the DFU (Bootloader) mode before a
 If the DFU mode is entered successfully, the keyboard will appear as a USB mass storage device under the name `RPI-RP2`.
 
 > For more infomation, please refer to [QMK: Flashing Firmware](https://docs.qmk.fm/#/newbs_flashing) and [QMK: Raspberry Pi RP2040 UF2](https://docs.qmk.fm/#/flashing?id=raspberry-pi-rp2040-uf2).
-
-If you need build/compile firmware, follow the steps:
-1. Git clone [firmware repo](https://github.com/ziteh/vial-qmk), checkout to `zite/ergosnm` branch.
-2. Open [QMK MSYS](https://msys.qmk.fm/) (or your preferred terminal).
-3. Build via command: `make zite/ergosnm:vial`. You may need to additionally install *make*.
 
 ## Test
 
