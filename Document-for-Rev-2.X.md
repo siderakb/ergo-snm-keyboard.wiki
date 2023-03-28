@@ -154,7 +154,7 @@ There are two way to flash firmware:
   3. Flash via commands, e.g. `qmk flash -kb zite/ergosnm -km vial` or `make zite/ergosnm:vial:flash`.
   4. Enter DFU mode. If you have other keyboards, you can also enter DFU mode before executing the command (the keyboard in DFU mode cannot type).
 
-Whichever way you use, you will need to enter the DFU (Bootloader) mode before actually flash. You can enter DFU mode by any of the following methods:
+Whichever way you use, you will need to enter the DFU (Bootloader) mode. You can enter DFU mode by any of the following methods:
 - Connect keyboard to computer, and double-tap RESET button.
 - Connect keyboard to computer, holding down the BOOT button, toggle RESET button once, then release the BOOT button.
 - Disconnecting the USB cable of keyboard, holding down the BOOT button, release the BOOT button after connecting keyboard to computer.
