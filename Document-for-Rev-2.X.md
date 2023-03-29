@@ -129,10 +129,12 @@ The cathode side is marked by lines on the diodes, and the other side is the ano
 <a href="https://i.imgur.com/CU7DXw2.jpg"><img src="https://i.imgur.com/CU7DXw2.jpg" width="480"></a>  
 ▲ Diode polarity marking.
 
-Solder hot-swap sockets with incorrect placement will block the hole.
+Solder hot-swap sockets with incorrect placement will block the hole. It is recommended to solder hot-swap sockets after setp [Test](#test).
 
 <a href="https://i.imgur.com/y9A23bO.jpg"><img src="https://i.imgur.com/y9A23bO.jpg" width="480"></a>  
 ▲ Hot-swap sockets placement.
+
+After solder is completed, remember to use a multimeter to test whether the power supply (3.3V and GND) or USB D+/- is not short-circuited.
 
 ## Connect the Cables
 
@@ -164,6 +166,12 @@ If the DFU mode is entered successfully, the keyboard will appear as a USB mass 
 > For more infomation, please refer to [QMK: Flashing Firmware](https://docs.qmk.fm/#/newbs_flashing) and [QMK: Raspberry Pi RP2040 UF2](https://docs.qmk.fm/#/flashing?id=raspberry-pi-rp2040-uf2).
 
 ## Test
+
+Onec the firmware is flashed, the keyboard is ready to work.
+
+Before proceeding to the next setps, you can test whether the keyboard is working properly to detect PCBs defects early.
+
+You can use a site like [this](https://en.key-test.ru/) or [this](https://keytest.vn/) to test the keybaord. Sine the switch may not be installed on keyboard at present, you can use tweezers to act as a switch.
 
 ## Assemble
 
