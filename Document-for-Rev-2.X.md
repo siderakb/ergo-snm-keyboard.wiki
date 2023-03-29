@@ -1,4 +1,8 @@
+![](https://i.imgur.com/ovP1uKJ.jpg)
+
 🚧 WIP 🚧
+
+This document for the `Rev 2.X` of the ErgoSNM keyboard, the latest is [`Rev 2.1`](https://github.com/ziteh/ergo-snm-keyboard/releases/tag/v2.1.0).
 
 # Features
 1. 64 keys in total, left half (with thumb cluster) 29+6 keys, right half (with trackball) 29 keys.
@@ -28,6 +32,10 @@ Each of the following PCBs requires one:
   - [Right](https://github.com/ziteh/ergo-snm-keyboard/tree/main/ErgoSNM_Keyboard/rev2/right)
 - [Thumb cluster](https://github.com/ziteh/ergo-snm-keyboard/tree/main/ErgoSNM_Keyboard/rev2/thumb_cluster)
 - [Trackball board](https://github.com/ziteh/pmw3360-pcb/releases/tag/v3.1.0) (i.e. PMW3360 PCB `Rev 3.1`).
+
+|Left|Right|Thumb cluster|Trackball board|
+|-|-|-|-|
+|![](https://i.imgur.com/lFPIKst.png)|![](https://i.imgur.com/YIMYJX9.png)|![](https://i.imgur.com/PUA9THP.png)|![](https://i.imgur.com/OyAF7rm.jpg)|
 
 ### Main Boards
 
@@ -62,6 +70,7 @@ If you use PCBA service, you don't have to prepare and solder most or even all o
 - One of the 2 USBs is used for connecting to the computer, and the other one is used to connect the other half of the keyboard. To connect the two halves, you can choose either USB or TRRS/TRS connector:
   - If you choose to use TRRS/TRS, then each half requires 1 USB and 1 TRRS/TRS.
   - If you choose to use USB, then each half requires 2 USB and no TRRS/TRS.
+- TRRS/TRS does not support hot plugging in principle.
 - If you want to save some money, you can consider not using PCBA service soldering `U1`, `F1` and `J1`\~`J4` (all are *Extended* parts), there parts are not very difficult to solder by soldering iron, and cheap to buy separately.
 - The above information may change over time, please refer to the actual situation.
 
@@ -93,11 +102,12 @@ For ErgoSNM `v2.0`, use [PMW3360 PCB `v3.0`](https://github.com/ziteh/pmw3360-pc
 | --- | ---------------------------------------- | ----------- |
 | 1   | Case set (left + right)                  |             |
 | 1   | Plate set (left + right + thumb cluster) |             |
+| 2   | Foot                                     |             |
 | 1   | Trackball                                | Diameter 40mm      |
 | 3   | Ball transfer units (BTUs)               |             |
 | 1   | TRS/TRRS/USB Type-C cable                |             |
 | 2   | 0.5mm Pitch 8P FPC/FFC Same Side Cables  |             |
-| 24  | M2 Insert nuts                           |             |
+| 24  | M2 threaded inserts                      |             |
 | 24  | M2 × 5mm screws                          |             |
 
 > For `v2.0`, use JST GH1.25 8P cable instead of FPC/FFC cable, please refer to the schematic for wiring sequence.
@@ -163,6 +173,8 @@ If the DFU mode is entered successfully, the keyboard will appear as a USB mass 
 
 > For more infomation, please refer to [QMK: Flashing Firmware](https://docs.qmk.fm/#/newbs_flashing) and [QMK: Raspberry Pi RP2040 UF2](https://docs.qmk.fm/#/flashing?id=raspberry-pi-rp2040-uf2).
 
+> ⚠ Please note that TRRS/TRS does not support hot plugging in principle, please plug and unplug TRRS/TRS cable after unplugging the USB cable between keyboard and computer.
+
 ## Test
 
 Onec the firmware is flashed, the keyboard is ready to work.
@@ -172,6 +184,27 @@ Before proceeding to the next setps, you can test whether the keyboard is workin
 You can use a site like [this](https://en.key-test.ru/) or [this](https://keytest.vn/) to test the keybaord. Sine the switch may not be installed on keyboard at present, you can use tweezers to act as a switch.
 
 ## Assemble
+
+1. Use soldering iron to installing threaded inserts in keyboard case.  
+2. Connect the FPC/FFC cables between main board and thumb cluster/trackball board.  
+![](https://i.imgur.com/kWDrTm2.jpg)
+
+3. Screw plates to the case.  
+![](https://i.imgur.com/54kXYYD.jpg)
+
+4. Insert switches into the plate and PCB, you can insert the corner switches first to fix. Before inserting switch into the hot-swap socket, check the switch pins are not bent, if you have bend pin, unbend the pin.
+![](https://i.imgur.com/5N0QGRi.jpg)
+
+![](https://i.imgur.com/Lklcmzc.jpg)
+
+![](https://i.imgur.com/BhxgrRT.jpg)
+
+5. Screw bottom cover and foots.
+![](https://i.imgur.com/zlm93b8.jpg)
+
+6. Add your keycaps. Plugin the TRRS/TRS or USB cable to connect two halves.
+
+> ⚠ Please note that TRRS/TRS does not support hot plugging in principle, please plug and unplug TRRS/TRS cable after unplugging the USB cable between keyboard and computer.
 
 ## Edit Keymap
 
