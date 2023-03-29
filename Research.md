@@ -1,3 +1,5 @@
+These projects have inspired or helped me complete ErgoSNM, thank you very much :)
+
 # Split/Ergonomic Keyboards
 - [Dactyl Manuform 5x6 with trackball](https://gitlab.com/keyboards1/dm_r_track): [QMK](https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/tractyl_manuform/5x6_right), Trackball (PMW3360), Teensy++ 2.0.
 - [Charybdis](https://github.com/Bastardkb/Charybdis): QMK, Trackball (PMW3360), Elite-C (ATmega32U4).
@@ -57,4 +59,3 @@
 - [Keyboard Mounting Styles](https://www.keyboard.university/200-courses/keyboard-mounting-styles-4lpp7)
 - [The Case of the Wayward Elite-C](https://medium.com/@keebio/the-case-of-the-wayward-elite-c-73f0fd691f88#3bf5): Split keyboard USB VBUS detection.
 - [Convert KLE to QMK info.json (QMK Firmware)](https://qmk.fm/converter/)
-- 
