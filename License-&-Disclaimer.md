@@ -1,4 +1,4 @@
-These docs and files without warranty of any kind, express or implied.  
+Documents and files included in pages Repositorie, Code, Releases and Wiki without warranty of any kind, express or implied.  
 Including but not limited to manufacturing, assembly, procurement and use at your own risk.  
 It is recommended to check yourself before manufacturing and use.
 
@@ -11,7 +11,7 @@ The following is a copy of the LICENSE:
 ```
 MIT License
 
-Copyright (c) 2022 ZiTe
+Copyright (c) 2023 ZiTe
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
