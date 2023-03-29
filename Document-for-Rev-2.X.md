@@ -106,7 +106,6 @@ Please refer to [pmw3360-pcb](https://github.com/ziteh/pmw3360-pcb).
 Steps summary:
 1. [Prepare parts](#prepare-parts)
 1. [Solder](#solder)
-1. [Connect the cables](#connect-the-cables)
 1. [Flash firmware](#flash-firmware)
 1. [Test](#test)
 1. [Assemble](#assemble)
@@ -129,14 +128,12 @@ The cathode side is marked by lines on the diodes, and the other side is the ano
 <a href="https://i.imgur.com/CU7DXw2.jpg"><img src="https://i.imgur.com/CU7DXw2.jpg" width="480"></a>  
 ▲ Diode polarity marking.
 
-Solder hot-swap sockets with incorrect placement will block the hole. It is recommended to solder hot-swap sockets after setp [Test](#test).
+Solder hot-swap sockets with incorrect placement will block the hole. It is recommended to solder hot-swap sockets after [Test](#test).
 
 <a href="https://i.imgur.com/y9A23bO.jpg"><img src="https://i.imgur.com/y9A23bO.jpg" width="480"></a>  
 ▲ Hot-swap sockets placement.
 
 After solder is completed, remember to use a multimeter to test whether the power supply (3.3V and GND) or USB D+/- is not short-circuited.
-
-## Connect the Cables
 
 ## Flash Firmware
 
@@ -176,6 +173,8 @@ You can use a site like [this](https://en.key-test.ru/) or [this](https://keytes
 ## Assemble
 
 ## Edit Keymap
+
+ErgoSNM support [Vial](https://get.vial.today/), you can edit keymap in real time, please refer to [Vial: User manual](https://get.vial.today/manual/).
 
 ## Complete
 
