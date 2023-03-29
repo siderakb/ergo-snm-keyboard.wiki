@@ -27,13 +27,13 @@ Each of the following PCBs requires one:
   - [Left](https://github.com/ziteh/ergo-snm-keyboard/tree/main/ErgoSNM_Keyboard/rev2/left)
   - [Right](https://github.com/ziteh/ergo-snm-keyboard/tree/main/ErgoSNM_Keyboard/rev2/right)
 - [Thumb cluster](https://github.com/ziteh/ergo-snm-keyboard/tree/main/ErgoSNM_Keyboard/rev2/thumb_cluster)
-- [Trackball board](https://github.com/ziteh/pmw3360-pcb) (i.e. PMW3360 PCB).
+- [Trackball board](https://github.com/ziteh/pmw3360-pcb/releases/tag/v3.1.0) (i.e. PMW3360 PCB `Rev 3.1`).
 
 ### Main Boards
 
 Since the parts of the left and right PCB are identical, the following table only lists the quantities required for one half, please multiple by 2 when actually manufacturing both halves.
 
-If you use PCBA service, you **don't have to prepare and solder** most or even all of the following parts yourself.
+If you use PCBA service, you don't have to prepare and solder most or even all of the following parts yourself.
 
 | Qty | Value          | Footprint                           | Designator      | JLCPCB#    | MFR. Part#           | Basic Parts\*      |
 | --- | -------------- | ----------------------------------- | --------------- | ---------- | -------------------- | ------------------ |
@@ -84,7 +84,8 @@ I did not prepare the PCBA files (i.e. BOM and CPL) for thumb cluster, if you ne
 
 ### Trackball Board
 
-Please refer to [pmw3360-pcb](https://github.com/ziteh/pmw3360-pcb).
+For ErgoSNM `v2.1`, use [PMW3360 PCB `v3.1`](https://github.com/ziteh/pmw3360-pcb/releases/tag/v3.1.0).  
+For ErgoSNM `v2.0`, use [PMW3360 PCB `v3.0`](https://github.com/ziteh/pmw3360-pcb/releases/tag/v3.0.0).
 
 ## Case and Others
 
@@ -118,7 +119,7 @@ Please refer to [Parts List](#parts-list) and prepare all the required pares.
 
 ## Solder
 
-If you use JLCPCB's PCBA service, most of the parts should not need to solder by yourself, but there are still some parts that need to solder manually.
+If you use PCBA service, most of the parts should not need to solder by yourself, but there are still some parts that need to solder manually.
 
 The parts that need attention are diodes (1N4148) and switch hot-swap sockers.
 
@@ -137,7 +138,7 @@ After solder is completed, remember to use a multimeter to test whether the powe
 
 ## Flash Firmware
 
-Firmware can be downloaded on [Releases](https://github.com/ziteh/ergo-snm-keyboard/releases) page. If you need build/compile firmware, follow the steps:
+`.uf2` firmware can be downloaded on [Releases](https://github.com/ziteh/ergo-snm-keyboard/releases) page. If you want to build/compile firmware, follow the steps:
 1. Git clone [firmware repo](https://github.com/ziteh/vial-qmk), checkout to `zite/ergosnm` branch.
 2. Open [QMK MSYS](https://msys.qmk.fm/) or your preferred terminal.
 3. Build via command `make zite/ergosnm:vial`. You may need to additionally install *make*.
@@ -150,7 +151,7 @@ There are two way to flash firmware:
 - QMK CLI
   1. Git clone [firmware repo](https://github.com/ziteh/vial-qmk), checkout to `zite/ergosnm` branch.
   2. Open [QMK MSYS](https://msys.qmk.fm/) or your preferred terminal.
-  3. Flash via commands, e.g. `qmk flash -kb zite/ergosnm -km vial` or `make zite/ergosnm:vial:flash`.
+  3. Flash via command, e.g. `qmk flash -kb zite/ergosnm -km vial` or `make zite/ergosnm:vial:flash`.
   4. Enter DFU mode. If you have other keyboards, you can also enter DFU mode before executing the command (the keyboard in DFU mode cannot type).
 
 Whichever way you use, you will need to enter the DFU (Bootloader) mode. You can enter DFU mode by any of the following methods:
