@@ -148,7 +148,7 @@ After solder is completed, remember to use a multimeter to test whether the powe
 
 ## Flash Firmware
 
-`.uf2` firmware can be downloaded on [Releases](https://github.com/ziteh/ergo-snm-keyboard/releases) page. If you want to build/compile firmware, follow the steps:
+Pre-build `.uf2` firmware can be downloaded from [Releases](https://github.com/ziteh/ergo-snm-keyboard/releases/tag/v2.1.0) page. If you want to build/compile firmware, follow the steps:
 1. Git clone [firmware repo](https://github.com/ziteh/vial-qmk), checkout to `zite/ergosnm` branch.
 2. Open [QMK MSYS](https://msys.qmk.fm/) or your preferred terminal.
 3. Build via command `make zite/ergosnm:vial`. You may need to additionally install *make*.
@@ -165,9 +165,9 @@ There are two way to flash firmware:
   4. Enter DFU mode. If you have other keyboards, you can also enter DFU mode before executing the command (the keyboard in DFU mode cannot type).
 
 Whichever way you use, you will need to enter the DFU (Bootloader) mode. You can enter DFU mode by any of the following methods:
-- Connect keyboard to computer, and double-tap RESET button.
-- Connect keyboard to computer, holding down the BOOT button, toggle RESET button once, then release the BOOT button.
-- Disconnecting the USB cable of keyboard, holding down the BOOT button, release the BOOT button after connecting keyboard to computer.
+- Connect keyboard to computer, double-tap RESET button.
+- Connect keyboard to computer, holding down BOOT button, toggle RESET button, then release BOOT button.
+- Disconnecting the USB cable of keyboard, holding down BOOT button, release BOOT button after connecting keyboard to computer.
 
 If the DFU mode is entered successfully, the keyboard will appear as a USB mass storage device under the name `RPI-RP2`.
 
