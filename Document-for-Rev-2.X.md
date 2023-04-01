@@ -100,15 +100,16 @@ For ErgoSNM `v2.0`, use [PMW3360 PCB `v3.0`](https://github.com/ziteh/pmw3360-pc
 
 | Qty | Part                                     | Description |
 | --- | ---------------------------------------- | ----------- |
-| 1   | Case set (left + right)                  |             |
-| 1   | Plate set (left + right + thumb cluster) |             |
-| 2   | Foot                                     |             |
-| 1   | Trackball                                | Diameter 40mm      |
-| 3   | Ball transfer units (BTUs)               |             |
-| 1   | TRS/TRRS/USB Type-C cable                |             |
-| 2   | 0.5mm Pitch 8P FPC/FFC Same Side Cables  |             |
-| 24  | M2 threaded inserts                      |             |
-| 24  | M2 × 5mm screws                          |             |
+| 1   | Case set                                 | Left Top/Bottom Cover + Right Top/Bottom Cover + Foots |
+| 1   | Plate set                                | Left + Right + Thumb cluster                           |
+| 1   | Trackball                                | Diameter 40mm                                          |
+| 3   | Ball transfer units (Ball rollers)       | MISUMI BCHJJ7 or BR869-7           |
+| 1   | TRS/TRRS or USB Type-C cable             | For connect two halves             |
+| 2   | FPC/FFC Cables                           | 0.5mm Pitch 8Pin Same Side         |
+| 21  | M2 threaded inserts                      | Outer Diameter: 3.5mm, Length: 3mm |
+| 21  | M2 × 5mm screws                          |             |
+| 4   | M2 × 8mm screws                          | For foots   |
+| 4   | M2 hex nuts                              | For foots   |
 
 > For `v2.0`, use JST GH1.25 8P cable instead of FPC/FFC cable, please refer to the schematic for wiring sequence.
 
