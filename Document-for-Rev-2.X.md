@@ -1,7 +1,5 @@
 ![](https://i.imgur.com/ovP1uKJ.jpg)
 
-🚧 WIP 🚧
-
 This document for the `Rev 2.X` of the ErgoSNM keyboard, the latest is [`Rev 2.1`](https://github.com/ziteh/ergo-snm-keyboard/releases/tag/v2.1.0).
 
 # Features
