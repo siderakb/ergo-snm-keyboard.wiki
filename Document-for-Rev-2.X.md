@@ -209,6 +209,8 @@ You can use a site like [this](https://en.key-test.ru/) or [this](https://keytes
 
 ErgoSNM support [Vial](https://get.vial.today/), you can edit keymap in real time, please refer to [Vial: User manual](https://get.vial.today/manual/).
 
+![](https://i.imgur.com/0yXPjm1.png)
+
 ## Complete
 
 Congratulations on getting a new keyboard🎉
