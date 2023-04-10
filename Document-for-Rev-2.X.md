@@ -1,4 +1,4 @@
-![](https://i.imgur.com/ovP1uKJ.jpg)
+![](https://i.imgur.com/DLbaynl.jpg)
 
 This document for the `Rev 2.X` of the ErgoSNM keyboard, the latest is [`Rev 2.1`](https://github.com/ziteh/ergo-snm-keyboard/releases/tag/v2.1.0).
 
@@ -122,6 +122,8 @@ Steps summary:
 1. [Edit keymap](#edit-keymap)
 1. [Complete](#complete)
 
+Video: [ErgoSNM Rev2.1 Soldering and Assembly](https://youtu.be/1BXKdrCFn6c)
+
 ## Prepare Parts
 
 Please refer to [Parts List](#parts-list) and prepare all the required pares.
@@ -214,3 +216,5 @@ ErgoSNM support [Vial](https://get.vial.today/), you can edit keymap in real tim
 ## Complete
 
 Congratulations on getting a new keyboard🎉
+
+![](https://i.imgur.com/ovP1uKJ.jpg)
