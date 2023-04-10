@@ -33,7 +33,7 @@ Each of the following PCBs requires one:
 
 |Left|Right|Thumb cluster|Trackball board|
 |-|-|-|-|
-|![](https://i.imgur.com/lFPIKst.png)|![](https://i.imgur.com/YIMYJX9.png)|![](https://i.imgur.com/PUA9THP.png)|![](https://i.imgur.com/OyAF7rm.jpg)|
+|[![](https://i.imgur.com/lFPIKst.png)](https://i.imgur.com/lFPIKst.png)|[![](https://i.imgur.com/YIMYJX9.png)](https://i.imgur.com/YIMYJX9.png)|[![](https://i.imgur.com/PUA9THP.png)](https://i.imgur.com/PUA9THP.png)|[![](https://i.imgur.com/OyAF7rm.jpg)](https://i.imgur.com/OyAF7rm.jpg)|
 
 ### Main Boards
 
@@ -193,11 +193,9 @@ You can use a site like [this](https://en.key-test.ru/) or [this](https://keytes
 3. Screw plates to the case.  
 ![](https://i.imgur.com/54kXYYD.jpg)
 
-4. Insert switches into the plate and PCB, you can insert the corner switches first to fix. Before inserting switch into the hot-swap socket, check the switch pins are not bent, if you have bend pin, unbend the pin.
-![](https://i.imgur.com/5N0QGRi.jpg)
-
-![](https://i.imgur.com/Lklcmzc.jpg)
-
+4. Insert switches into the plate and PCB, you can insert the corner switches first to fix. Before inserting switch into the hot-swap socket, check the switch pins are not bent, if you have bend pin, unbend the pin.  
+![](https://i.imgur.com/5N0QGRi.jpg)  
+![](https://i.imgur.com/Lklcmzc.jpg)  
 ![](https://i.imgur.com/BhxgrRT.jpg)
 
 5. Screw bottom cover and foots.
@@ -211,7 +209,7 @@ You can use a site like [this](https://en.key-test.ru/) or [this](https://keytes
 
 ErgoSNM support [Vial](https://get.vial.today/), you can edit keymap in real time, please refer to [Vial: User manual](https://get.vial.today/manual/).
 
-![](https://i.imgur.com/0yXPjm1.png)
+[![](https://i.imgur.com/0yXPjm1.png)](https://i.imgur.com/0yXPjm1.png)
 
 ## Complete
 
