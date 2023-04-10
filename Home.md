@@ -1,6 +1,8 @@
 
 Welcome to the *ErgoSNM Keyboard* Wiki!
 
+The latest release is [ErgoSNM `Rev 2.1`](https://github.com/ziteh/ergo-snm-keyboard/wiki/Document-for-Rev-2.X).
+
 # Videos
 
 Development process [YouTube playlist](https://youtube.com/playlist?list=PL1kBTdTo-vGbdUH9_YovZvkGXuNMB03fa).
