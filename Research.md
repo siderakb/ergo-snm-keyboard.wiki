@@ -17,6 +17,7 @@ These projects have inspired or helped me complete ErgoSNM, thank you very much 
 - [Dactyl Manuform Mini PCB](https://github.com/Bastardkb/Dactyl-Manuform-PCB-Plate): Flexible PCB made for the Dactyl Manuform Mini.
 - [Angry Miao - AM HATSU](https://www.angrymiao.com/am-hatsu/) Wireless.
 - [VHD DESIGNER KEYBOARD](https://www.vexc-how-design.com/overview): Wireless.
+- [ExDactyl](https://github.com/LSChyi/ex-dactyl-keyboard).
 
 # Normal Keyboards
 - [Fuyu](https://github.com/zykrah/fuyu): QMK, RP2040.
