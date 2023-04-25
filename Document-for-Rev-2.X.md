@@ -22,14 +22,14 @@ This document for the `Rev 2.X` of the ErgoSNM keyboard, the latest is [`Rev 2.1
 
 ## PCB and Electronic Parts
 
-All electronic components required for PCBs are listed here.
-
-Each of the following PCBs requires one:
+All electronic components required for PCBs are listed here. Each of the following PCBs requires one:
 - Main boards
   - [Left](https://github.com/ziteh/ergo-snm-keyboard/tree/main/ErgoSNM_Keyboard/rev2/left)
   - [Right](https://github.com/ziteh/ergo-snm-keyboard/tree/main/ErgoSNM_Keyboard/rev2/right)
 - [Thumb cluster](https://github.com/ziteh/ergo-snm-keyboard/tree/main/ErgoSNM_Keyboard/rev2/thumb_cluster)
 - [Trackball board](https://github.com/ziteh/pmw3360-pcb/releases/tag/v3.1.0) (i.e. PMW3360 PCB `Rev 3.1`).
+
+The files of *Left*, *Right* and *Thumb cluster* can be downloaded [HERE](https://github.com/ziteh/ergo-snm-keyboard/releases/tag/v2.1.0), while *Trackball board* is [HERE](https://github.com/ziteh/pmw3360-pcb/releases/tag/v3.1.0).
 
 |Left|Right|Thumb cluster|Trackball board|
 |-|-|-|-|
