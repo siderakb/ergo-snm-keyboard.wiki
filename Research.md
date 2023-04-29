@@ -18,6 +18,7 @@ These projects have inspired or helped me complete ErgoSNM, thank you very much 
 - [Angry Miao - AM HATSU](https://www.angrymiao.com/am-hatsu/) Wireless.
 - [VHD DESIGNER KEYBOARD](https://www.vexc-how-design.com/overview): Wireless.
 - [ExDactyl](https://github.com/LSChyi/ex-dactyl-keyboard).
+- [MoErgo Glove80](https://www.moergo.com/): Wireless.
 
 # Normal Keyboards
 - [Fuyu](https://github.com/zykrah/fuyu): QMK, RP2040.
