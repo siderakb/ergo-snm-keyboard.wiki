@@ -51,6 +51,7 @@ These projects have inspired or helped me complete ErgoSNM, thank you very much 
 - [Keyplus](https://github.com/ahtn/keyplus)
 - [Redox](https://github.com/mattdibi/redox-w-firmware)
 - [Anne Pro Keyboard Firmware](https://github.com/ah-/anne-key)
+- [nrf52-keyboard](https://github.com/Lotlab/nrf52-keyboard)
 
 # Others
 - [MechKey](https://mechkey.org/): Keyboard list.
