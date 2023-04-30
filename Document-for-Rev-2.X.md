@@ -2,6 +2,8 @@
 
 This document for the `Rev 2.X` of the ErgoSNM keyboard, the latest is [`Rev 2.1`](https://github.com/ziteh/ergo-snm-keyboard/releases/tag/v2.1.0).
 
+My blog post: [ErgoSNM——有軌跡球的分離式人體工學QMK鍵盤 (v2.1)](https://ziteh.github.io/posts/ergosnm-v2-1-intro/)
+
 # Features
 1. 64 keys in total, left half (with thumb cluster) 29+6 keys, right half (with trackball) 29 keys.
 1. Trackball for mouse cursor and scroll wheel, powered by [PMW3360DM-T2QU](https://www.pixart.com/products-detail/10/PMW3360DM-T2QU) optical mouse sensor.
