@@ -14,7 +14,7 @@ This document for the `Rev 2.X` of the ErgoSNM keyboard, the latest is [`Rev 2.1
 1. Resettable fuse to prevent power short circuit and/or overcurrent.
 1. RESET and BOOT buttons for RP2040.
 1. One user/state LED.
-1. Either TRRS/TRS or USB Type-C can be selected for two halves communication cable connector.
+1. Either 3.5mm TRRS/TRS or USB Type-C can be selected for two halves communication cable connector.
 1. SWD and USB D+/- pads for debugging (*left half only*).
 1. 500mA 3.3V LDO regulator.
 1. JLCPCB's PCBA service available, no need to solder parts yourself.
