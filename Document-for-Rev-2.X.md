@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/DLbaynl.jpg)
 
-This document for the `Rev 2.X` of the ErgoSNM keyboard, the latest is [`Rev 2.1`](https://github.com/ziteh/ergo-snm-keyboard/releases/tag/v2.1.0).
+This document for the `Rev 2.X` of the ErgoSNM keyboard, the latest is [`Rev 2.1`](https://github.com/siderakb/ergo-snm-keyboard/releases/tag/v2.1.0).
 
 My blog post: [ErgoSNM——有軌跡球的分離式人體工學QMK鍵盤 (v2.1)](https://ziteh.github.io/posts/ergosnm-v2-1-intro/)
 
@@ -27,12 +27,12 @@ My blog post: [ErgoSNM——有軌跡球的分離式人體工學QMK鍵盤 (v2.1)
 
 All electronic components required for PCBs are listed here. Each of the following PCBs requires one:
 - Main boards
-  - [Left](https://github.com/ziteh/ergo-snm-keyboard/tree/main/ErgoSNM_Keyboard/rev2/left)
-  - [Right](https://github.com/ziteh/ergo-snm-keyboard/tree/main/ErgoSNM_Keyboard/rev2/right)
-- [Thumb cluster](https://github.com/ziteh/ergo-snm-keyboard/tree/main/ErgoSNM_Keyboard/rev2/thumb_cluster)
-- [Trackball board](https://github.com/ziteh/pmw3360-pcb/releases/tag/v3.1.0) (i.e. PMW3360 PCB `Rev 3.1`).
+  - [Left](https://github.com/siderakb/ergo-snm-keyboard/tree/main/ErgoSNM_Keyboard/rev2/left)
+  - [Right](https://github.com/siderakb/ergo-snm-keyboard/tree/main/ErgoSNM_Keyboard/rev2/right)
+- [Thumb cluster](https://github.com/siderakb/ergo-snm-keyboard/tree/main/ErgoSNM_Keyboard/rev2/thumb_cluster)
+- [Trackball board](https://github.com/siderakb/pmw3360-pcb/releases/tag/v3.1.0) (i.e. PMW3360 PCB `Rev 3.1`).
 
-The files of *Left*, *Right* and *Thumb cluster* can be downloaded [HERE](https://github.com/ziteh/ergo-snm-keyboard/releases/tag/v2.1.0), while *Trackball board* is [HERE](https://github.com/ziteh/pmw3360-pcb/releases/tag/v3.1.0).
+The files of *Left*, *Right* and *Thumb cluster* can be downloaded [HERE](https://github.com/siderakb/ergo-snm-keyboard/releases/tag/v2.1.0), while *Trackball board* is [HERE](https://github.com/siderakb/pmw3360-pcb/releases/tag/v3.1.0).
 
 |Left|Right|Thumb cluster|Trackball board|
 |-|-|-|-|
@@ -94,8 +94,8 @@ I did not prepare the PCBA files (i.e. BOM and CPL) for thumb cluster, if you ne
 
 ### Trackball Board
 
-For ErgoSNM `v2.1`, use [PMW3360 PCB `v3.1`](https://github.com/ziteh/pmw3360-pcb/releases/tag/v3.1.0).  
-For ErgoSNM `v2.0`, use [PMW3360 PCB `v3.0`](https://github.com/ziteh/pmw3360-pcb/releases/tag/v3.0.0).
+For ErgoSNM `v2.1`, use [PMW3360 PCB `v3.1`](https://github.com/siderakb/pmw3360-pcb/releases/tag/v3.1.0).  
+For ErgoSNM `v2.0`, use [PMW3360 PCB `v3.0`](https://github.com/siderakb/pmw3360-pcb/releases/tag/v3.0.0).
 
 ## Case and Others
 
@@ -152,8 +152,8 @@ After solder is completed, remember to use a multimeter to test whether the powe
 
 ## Flash Firmware
 
-Pre-build `.uf2` firmware can be downloaded from [Releases](https://github.com/ziteh/ergo-snm-keyboard/releases/tag/v2.1.0) page. If you want to build/compile firmware, follow the steps:
-1. Git clone [firmware repo](https://github.com/ziteh/vial-qmk), checkout to `zite/ergosnm` branch.
+Pre-build `.uf2` firmware can be downloaded from [Releases](https://github.com/siderakb/ergo-snm-keyboard/releases/tag/v2.1.0) page. If you want to build/compile firmware, follow the steps:
+1. Git clone [firmware repo](https://github.com/siderakb/vial-qmk), checkout to `siderakb/ergosnm` branch.
 2. Open [QMK MSYS](https://msys.qmk.fm/) or your preferred terminal.
 3. Build via command `make zite/ergosnm:vial`. You may need to additionally install *make*.
 
@@ -163,7 +163,7 @@ There are two way to flash firmware:
   2. Enter DFU mode.
   3. Copy and paste `.uf2` file to the `RPI-RP2` device.
 - QMK CLI
-  1. Git clone [firmware repo](https://github.com/ziteh/vial-qmk), checkout to `zite/ergosnm` branch.
+  1. Git clone [firmware repo](https://github.com/siderakb/vial-qmk), checkout to `siderakb/ergosnm` branch.
   2. Open [QMK MSYS](https://msys.qmk.fm/) or your preferred terminal.
   3. Flash via command, e.g. `qmk flash -kb zite/ergosnm -km vial` or `make zite/ergosnm:vial:flash`.
   4. Enter DFU mode. If you have other keyboards, you can also enter DFU mode before executing the command (the keyboard in DFU mode cannot type).
