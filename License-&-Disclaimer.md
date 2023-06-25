@@ -2,7 +2,7 @@ Documents and files included in pages Repositorie, Code, Releases and Wiki witho
 Including but not limited to manufacturing, assembly, procurement and use at your own risk.  
 It is recommended to check yourself before manufacturing and use.
 
-For the full statement, please see [LICENSE](https://github.com/ziteh/ergo-snm-keyboard/blob/main/LICENSE).
+For the full statement, please see [LICENSE](https://github.com/siderakb/ergo-snm-keyboard/blob/main/LICENSE).
 
 ---
 
